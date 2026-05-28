@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/api-gateway/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/api-gateway",
+  "projects": {
+    "analytics": {
+      "type": "library",
+      "root": "libs/analytics",
+      "entryFile": "index",
+      "sourceRoot": "libs/analytics/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/analytics/tsconfig.lib.json"
+      }
+    },
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "api-platform": {
+      "type": "library",
+      "root": "libs/api-platform",
+      "entryFile": "index",
+      "sourceRoot": "libs/api-platform/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/api-platform/tsconfig.lib.json"
+      }
+    },
+    "clinical-documentation": {
+      "type": "library",
+      "root": "libs/clinical-documentation",
+      "entryFile": "index",
+      "sourceRoot": "libs/clinical-documentation/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/clinical-documentation/tsconfig.lib.json"
+      }
+    },
+    "compliance": {
+      "type": "library",
+      "root": "libs/compliance",
+      "entryFile": "index",
+      "sourceRoot": "libs/compliance/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/compliance/tsconfig.lib.json"
+      }
+    },
+    "diagnostics": {
+      "type": "library",
+      "root": "libs/diagnostics",
+      "entryFile": "index",
+      "sourceRoot": "libs/diagnostics/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/diagnostics/tsconfig.lib.json"
+      }
+    },
+    "encounter-management": {
+      "type": "library",
+      "root": "libs/encounter-management",
+      "entryFile": "index",
+      "sourceRoot": "libs/encounter-management/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/encounter-management/tsconfig.lib.json"
+      }
+    },
+    "finance": {
+      "type": "library",
+      "root": "libs/finance",
+      "entryFile": "index",
+      "sourceRoot": "libs/finance/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/finance/tsconfig.lib.json"
+      }
+    },
+    "human-resources": {
+      "type": "library",
+      "root": "libs/human-resources",
+      "entryFile": "index",
+      "sourceRoot": "libs/human-resources/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/human-resources/tsconfig.lib.json"
+      }
+    },
+    "identity-and-access": {
+      "type": "library",
+      "root": "libs/identity-and-access",
+      "entryFile": "index",
+      "sourceRoot": "libs/identity-and-access/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/identity-and-access/tsconfig.lib.json"
+      }
+    },
+    "infrastructure": {
+      "type": "library",
+      "root": "libs/infrastructure",
+      "entryFile": "index",
+      "sourceRoot": "libs/infrastructure/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/infrastructure/tsconfig.lib.json"
+      }
+    },
+    "patient-engagement": {
+      "type": "library",
+      "root": "libs/patient-engagement",
+      "entryFile": "index",
+      "sourceRoot": "libs/patient-engagement/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/patient-engagement/tsconfig.lib.json"
+      }
+    },
+    "scheduling": {
+      "type": "library",
+      "root": "libs/scheduling",
+      "entryFile": "index",
+      "sourceRoot": "libs/scheduling/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/scheduling/tsconfig.lib.json"
+      }
+    },
+    "supply-chain": {
+      "type": "library",
+      "root": "libs/supply-chain",
+      "entryFile": "index",
+      "sourceRoot": "libs/supply-chain/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/supply-chain/tsconfig.lib.json"
+      }
+    }
+  }
+}
