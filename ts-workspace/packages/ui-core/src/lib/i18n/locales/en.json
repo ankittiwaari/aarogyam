@@ -1,0 +1,1591 @@
+{
+  "common": {
+    "required": "Required",
+    "signIn": "Sign in",
+    "signingIn": "Signing in",
+    "signOut": "Sign out",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "forgotPassword": "Forgot password?",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "search": "Search",
+    "updated": "Updated",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "app": {
+    "name": "HMS",
+    "fullName": "Hospital Management System",
+    "branch": "Central Hospital · Main Branch"
+  },
+  "shell": {
+    "patientSearchPlaceholder": "Search patient by name, UHID, or mobile",
+    "userMenuLabel": "User menu",
+    "nav": {
+      "dashboard": "Dashboard",
+      "registration": "Registration",
+      "appointments": "Appointments",
+      "queue": "Queue",
+      "ipd": "IPD",
+      "nursing": "Nursing station",
+      "observations": "Observations",
+      "diagnostics": "Diagnostics",
+      "discharge": "Discharge",
+      "emr": "EMR",
+      "pharmacy": "Pharmacy",
+      "icu": "ICU",
+      "billing": "Billing",
+      "tpa": "TPA",
+      "reports": "Reports",
+      "comingSoon": "Coming soon"
+    }
+  },
+  "login": {
+    "title": "Sign in to HMS",
+    "subtitle": "Hospital Management System",
+    "needAccess": "Need access? Contact your hospital administrator.",
+    "submitFailed": "We couldn't sign you in. Check your details and try again.",
+    "identifier": {
+      "label": "Email or mobile number",
+      "hint": "Use your hospital email, or your 10-digit mobile number.",
+      "placeholder": "name@hospital.in or 98765 43210"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password"
+    },
+    "errors": {
+      "identifierRequired": "Enter your email or mobile number.",
+      "passwordRequired": "Enter your password.",
+      "passwordTooShort": "Password must be at least 8 characters.",
+      "mobileFormat": "Mobile number must be 10 digits (starting 6-9).",
+      "identifierFormat": "Enter a valid email address or 10-digit mobile number."
+    }
+  },
+  "discharge": {
+    "title": "Discharge & financials",
+    "subtitle": "IPD discharge clearance and running bill",
+    "tabs": {
+      "board": "Discharge clearance",
+      "financials": "Financials",
+      "history": "Discharge history"
+    },
+    "status": {
+      "pendingMedical": "Pending Medical",
+      "pendingPharmacy": "Pending Pharmacy",
+      "pendingBilling": "Pending Billing",
+      "ready": "Ready for Discharge"
+    },
+    "column": {
+      "empty": "No patients"
+    },
+    "card": {
+      "dragHandle": "Drag to move patient",
+      "toggleChecklist": "Show clearance checklist",
+      "tasksDone": "{{done}}/{{total}} tasks done",
+      "generateSummary": "Generate summary",
+      "reviewSummary": "Review summary",
+      "summarySigned": "Summary signed",
+      "summaryPending": "Summary pending",
+      "dischargePatient": "Discharge patient",
+      "tasksOutstanding": "Complete all clearance tasks to discharge",
+      "summaryNotSigned": "Discharge summary not signed"
+    },
+    "confirm": {
+      "title": "Discharge patient",
+      "body": "This will discharge {{name}} · {{mrn}} from bed {{bed}}, close the encounter, and free the bed. This cannot be undone.",
+      "confirm": "Discharge patient",
+      "summarySigned": "Discharge summary signed"
+    },
+    "dischargedToday": {
+      "title": "Discharged today ({{count}})",
+      "at": "Discharged {{time}}"
+    },
+    "checklist": {
+      "consultantSignature": "Consultant signature",
+      "summaryDictated": "Discharge summary dictated",
+      "removeLines": "Remove IV lines / catheter",
+      "fitForDischarge": "Certified fit for discharge",
+      "reconcileMeds": "Medication reconciliation",
+      "returnIvFluids": "Return unused IV fluids",
+      "dispenseTakeHome": "Dispense take-home medication",
+      "finalBill": "Final bill generated",
+      "settleCoPay": "Settle co-pay",
+      "tpaApproval": "TPA final approval",
+      "transportArranged": "Transport arranged"
+    },
+    "summary": {
+      "title": "Discharge summary",
+      "documentTitle": "Discharge Summary",
+      "patient": "Patient",
+      "primaryDiagnosis": "Primary diagnosis",
+      "hospitalCourse": "Hospital course",
+      "hospitalCoursePlaceholder": "Describe the course of stay, key interventions, and response to treatment.",
+      "dischargeMeds": "Discharge medications",
+      "followUpPlan": "Follow-up plan",
+      "signFinalize": "Sign & finalize",
+      "confirmSign": "Confirm & sign",
+      "confirmBody": "This finalizes the discharge summary for {{name}} · {{mrn}} and advances them to pharmacy clearance."
+    },
+    "financials": {
+      "selectPatient": "Patient",
+      "noData": "No financial data for this patient.",
+      "runningBill": "Running bill",
+      "insuranceLabel": "Insurance",
+      "insurance": {
+        "pending": "Pre-auth pending",
+        "approved": "Approved",
+        "exhausted": "Exhausted"
+      },
+      "categories": {
+        "roomRent": "Room rent",
+        "pharmacy": "Pharmacy",
+        "diagnostics": "Diagnostics",
+        "doctorFees": "Doctor fees"
+      },
+      "preAuthUsage": "Pre-authorization usage",
+      "percentOfApproved": "{{percent}}% of approved",
+      "bill": "Bill",
+      "approved": "Approved",
+      "limitExceeded": "Limit exceeded — request enhancement"
+    },
+    "history": {
+      "searchLabel": "Search",
+      "searchPlaceholder": "Name or MRN",
+      "dispositionLabel": "Disposition",
+      "wardLabel": "Ward",
+      "all": "All",
+      "count": "Showing {{shown}} of {{total}} discharges",
+      "empty": "No discharges recorded yet.",
+      "noMatch": "No discharges match your filters.",
+      "clearFilters": "Clear filters",
+      "view": "View",
+      "viewAria": "View discharge summary for {{name}}",
+      "los": "{{days}}d",
+      "losFull_one": "{{count}} day",
+      "losFull_other": "{{count}} days",
+      "col": {
+        "patient": "Patient",
+        "wardBed": "Ward / Bed",
+        "admitted": "Admitted",
+        "discharged": "Discharged",
+        "los": "Stay",
+        "diagnosis": "Primary diagnosis",
+        "disposition": "Disposition",
+        "actions": "Actions"
+      },
+      "disposition": {
+        "routine": "Routine",
+        "lama": "Against advice",
+        "transferred": "Transferred",
+        "absconded": "Absconded",
+        "deceased": "Deceased"
+      },
+      "record": {
+        "admitted": "Admitted",
+        "discharged": "Discharged",
+        "lengthOfStay": "Length of stay",
+        "consultant": "Consultant",
+        "disposition": "Disposition"
+      }
+    }
+  },
+  "nursing": {
+    "title": "Nursing station",
+    "ward": "General Medical — Floor 3",
+    "shift": "Day shift · 08:00–20:00",
+    "notifications_zero": "No active alerts",
+    "notifications_one": "1 active alert",
+    "notifications_other": "{{count}} active alerts",
+    "tabs": {
+      "emar": "eMAR Grid",
+      "vitals": "Vitals Flowsheet",
+      "handover": "Shift Handover"
+    },
+    "alerts": {
+      "statOrder": "STAT order",
+      "criticalVital": "Critical vital",
+      "abnormalLab": "Abnormal lab"
+    },
+    "news": {
+      "critical": "NEWS score {{score}} — critical, escalate",
+      "normal": "NEWS score {{score}}",
+      "srCritical": "Critical — requires escalation"
+    },
+    "emar": {
+      "patient": "Patient",
+      "medication": "Medication",
+      "now": "Now",
+      "overdue": "Overdue",
+      "actions": {
+        "administer": "Administer",
+        "refuse": "Mark refused",
+        "hold": "Hold dose"
+      },
+      "status": {
+        "administered": "Given",
+        "refused": "Refused",
+        "held": "Held"
+      }
+    },
+    "medDialog": {
+      "titleAdminister": "Confirm administration",
+      "titleRefuse": "Record refusal",
+      "titleHold": "Hold dose",
+      "bed": "Bed",
+      "confirmAdminister": "Administer",
+      "confirmRefuse": "Mark refused",
+      "confirmHold": "Hold dose",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Add a brief reason",
+      "reasonRequired": "A reason is required.",
+      "reasons": {
+        "declined": "Patient declined",
+        "npo": "NPO / fasting",
+        "clinicalHold": "Clinical hold",
+        "unavailable": "Drug unavailable",
+        "vitalsOut": "Vitals out of range"
+      }
+    },
+    "vitals": {
+      "patient": "Patient",
+      "temp": "Temp",
+      "bpSystolic": "BP Sys",
+      "bpDiastolic": "BP Dia",
+      "heartRate": "HR",
+      "spo2": "SpO2",
+      "glanceHint": "Ward NEWS2 at a glance, most urgent first. Open a patient to record full observations.",
+      "action": "Capture",
+      "record": "Record obs",
+      "recordAria": "Record observations for {{name}}"
+    },
+    "handover": {
+      "incidents": "Critical incidents (last 12h)",
+      "pendingLabs": "Pending STAT labs",
+      "newAdmissions": "New admissions — triage",
+      "discharges": "Scheduled for discharge"
+    }
+  },
+  "ipd": {
+    "bedManagement": {
+      "title": "Bed management",
+      "pendingAdmissions": "Pending admissions",
+      "pendingCount_zero": "No pending admissions",
+      "pendingCount_one": "1 pending admission",
+      "pendingCount_other": "{{count}} pending admissions",
+      "noAdmissions": "All admissions have been assigned.",
+      "draggable": "Draggable patient card",
+      "room": "Room {{number}}",
+      "legendLabel": "Bed status legend",
+      "selectors": {
+        "floor": "Floor",
+        "ward": "Ward"
+      },
+      "floor": {
+        "ground": "Ground floor",
+        "first": "First floor"
+      },
+      "ward": {
+        "generalA": "General Ward A",
+        "generalB": "General Ward B",
+        "icu": "ICU",
+        "private": "Private Ward"
+      },
+      "wardKind": {
+        "ICU": "ICU",
+        "PRIVATE": "Private",
+        "SEMI_PRIVATE": "Semi-private",
+        "GENERAL": "General"
+      },
+      "legend": {
+        "vacant": "Vacant",
+        "occupied": "Occupied",
+        "cleaning": "Cleaning",
+        "maintenance": "Maintenance"
+      },
+      "bed": {
+        "aria": {
+          "bed": "Bed"
+        }
+      }
+    }
+  },
+  "registration": {
+    "title": "Register patient",
+    "subtitle": "OPD reception · new patient entry",
+    "placeholder": {
+      "select": "Select"
+    },
+    "sections": {
+      "identity": {
+        "title": "Patient identity",
+        "description": "Name and demographics."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Mobile is the primary patient locator and is searchable."
+      },
+      "visit": {
+        "title": "Visit",
+        "description": "This routes the patient to the right queue."
+      },
+      "payer": {
+        "title": "Payer / billing",
+        "description": "Insurer or scheme details for this encounter."
+      },
+      "identifiers": {
+        "title": "Government identifiers",
+        "description": "Optional. Aadhaar will be masked on display."
+      }
+    },
+    "fields": {
+      "honorific": {
+        "label": "Title"
+      },
+      "fullName": {
+        "label": "Full name",
+        "placeholder": "Full legal name"
+      },
+      "sex": {
+        "label": "Sex",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "dobMode": {
+        "label": "Date of birth or age",
+        "dob": "Date of birth",
+        "age": "Use age"
+      },
+      "dob": {
+        "label": "Date of birth",
+        "placeholder": "DD/MM/YYYY",
+        "estimatedNote": "Stored as estimated date of birth on Jan 1 of the implied year."
+      },
+      "age": {
+        "label": "Age",
+        "unit": "years"
+      },
+      "bloodGroup": {
+        "label": "Blood group"
+      },
+      "mobile": {
+        "label": "Mobile number"
+      },
+      "altMobile": {
+        "label": "Alternate mobile"
+      },
+      "email": {
+        "label": "Email"
+      },
+      "addressLine1": {
+        "label": "Address line 1"
+      },
+      "addressLine2": {
+        "label": "Address line 2"
+      },
+      "city": {
+        "label": "City"
+      },
+      "state": {
+        "label": "State / UT",
+        "placeholder": "Select state or UT"
+      },
+      "pin": {
+        "label": "PIN code"
+      },
+      "aadhaar": {
+        "label": "Aadhaar",
+        "hint": "12 digits. Shown masked everywhere except on explicit reveal."
+      },
+      "abha": {
+        "label": "ABHA",
+        "hint": "14-digit ABHA number or ABHA address (name@abdm)."
+      },
+      "visitType": {
+        "label": "Visit type",
+        "placeholder": "Select visit type"
+      },
+      "department": {
+        "label": "Department / specialty",
+        "placeholder": "Select department"
+      },
+      "consultingDoctor": {
+        "label": "Consulting doctor",
+        "placeholder": "Select doctor",
+        "selectDepartmentFirst": "Select a department first."
+      },
+      "sourceOfReferral": {
+        "label": "Source of referral",
+        "hint": "External doctor or clinic. Optional."
+      },
+      "paymentCategory": {
+        "label": "Payment category",
+        "placeholder": "Select payment category"
+      },
+      "payerName": {
+        "label": "Primary payer / TPA",
+        "hint": "Insurer, corporate sponsor, or government scheme name."
+      },
+      "policyMemberId": {
+        "label": "Policy / member ID"
+      }
+    },
+    "options": {
+      "visitType": {
+        "new_patient": "New patient",
+        "follow_up": "Follow-up",
+        "post_op": "Post-op",
+        "walk_in": "Walk-in",
+        "referral": "Referral"
+      },
+      "department": {
+        "general_medicine": "General Medicine",
+        "orthopaedics": "Orthopaedics",
+        "cardiology": "Cardiology",
+        "paediatrics": "Paediatrics",
+        "obgyn": "Obstetrics & Gynaecology",
+        "ent": "ENT",
+        "dermatology": "Dermatology",
+        "ophthalmology": "Ophthalmology",
+        "neurology": "Neurology",
+        "gastroenterology": "Gastroenterology"
+      },
+      "paymentCategory": {
+        "cash": "Cash / out-of-pocket",
+        "private_insurance": "Private insurance",
+        "corporate_scheme": "Corporate / employer scheme",
+        "government_scheme": "Government scheme"
+      }
+    },
+    "actions": {
+      "save": "Register patient",
+      "saveAndAnother": "Save & add another",
+      "saveAndPrint": "Save & print slip",
+      "cancel": "Cancel"
+    },
+    "slip": {
+      "title": "Patient registration slip",
+      "tba": "To be assigned",
+      "uhid": "UHID",
+      "token": "Token",
+      "dateTime": "Date / Time",
+      "name": "Name",
+      "ageSex": "Age / Sex",
+      "mobile": "Mobile",
+      "visit": "Visit",
+      "department": "Department",
+      "doctor": "Doctor",
+      "referral": "Referred by",
+      "address": "Address",
+      "note": "Please bring this slip on every subsequent visit."
+    },
+    "errors": {
+      "summary_one": "{{count}} field needs attention",
+      "summary_other": "{{count}} fields need attention",
+      "submitFailed": "Couldn't save this patient. Check your entries and try again.",
+      "fullNameRequired": "Enter the patient's full name.",
+      "sexRequired": "Select the patient's sex.",
+      "dobRequired": "Enter date of birth.",
+      "dobFormat": "Date must be DD/MM/YYYY.",
+      "dobFuture": "Date of birth cannot be in the future.",
+      "ageRequired": "Enter the patient's age.",
+      "ageRange": "Age must be a whole number between 0 and 150.",
+      "mobileRequired": "Enter a mobile number.",
+      "mobileFormat": "Mobile number must be 10 digits (starting 6-9).",
+      "altMobileFormat": "Alternate mobile must be 10 digits (starting 6-9).",
+      "emailFormat": "Enter a valid email address.",
+      "addressLine1Required": "Enter the street address.",
+      "cityRequired": "Enter the city.",
+      "stateRequired": "Select a state or union territory.",
+      "pinFormat": "PIN code must be 6 digits.",
+      "aadhaarFormat": "Aadhaar must be 12 digits.",
+      "abhaFormat": "Enter a 14-digit ABHA number or an ABHA address (name@abdm).",
+      "visitTypeRequired": "Select a visit type.",
+      "departmentRequired": "Select a department.",
+      "consultingDoctorRequired": "Select a consulting doctor.",
+      "consultingDoctorMismatch": "This doctor does not belong to the selected department.",
+      "paymentCategoryRequired": "Select a payment category.",
+      "payerNameRequired": "Enter the insurer, sponsor, or scheme name.",
+      "policyMemberIdRequired": "Enter the policy or member ID."
+    }
+  },
+  "dashboard": {
+    "admin": {
+      "title": "Hospital overview",
+      "subtitle": "Administrator dashboard",
+      "range": {
+        "today": "Today",
+        "week": "This week",
+        "month": "This month"
+      },
+      "kpi": {
+        "occupancy": "Bed occupancy",
+        "occupancyUnit": "%",
+        "admissions": "Admissions today",
+        "discharges": "Discharges today",
+        "revenue": "Revenue today",
+        "alos": "Avg. length of stay",
+        "alosUnit": "days",
+        "tpaPending": "Pending TPA approvals",
+        "vsYesterday": "vs yesterday"
+      },
+      "charts": {
+        "flow": "Admissions vs discharges · last 14 days",
+        "admissions": "Admissions",
+        "discharges": "Discharges",
+        "revenueByDept": "Revenue by department · this week",
+        "noData": "No data for this range."
+      },
+      "status": {
+        "stable": "Within range",
+        "caution": "Watch",
+        "critical": "Above threshold"
+      }
+    }
+  },
+  "appointments": {
+    "title": "Appointment scheduler",
+    "subtitle": "OPD reception · doctor / time-slot board",
+    "view": {
+      "board": "Board",
+      "day": "Day list"
+    },
+    "day": {
+      "doctorLabel": "Doctor"
+    },
+    "toolbar": {
+      "previousDay": "Previous day",
+      "nextDay": "Next day",
+      "today": "Today",
+      "departmentLabel": "Department",
+      "allDepartments": "All departments",
+      "doctorSearchLabel": "Find doctor",
+      "doctorSearchPlaceholder": "Doctor name",
+      "summary": "{{booked}} booked · {{open}} open"
+    },
+    "grid": {
+      "doctorColumn": "Doctor",
+      "now": "Now",
+      "book": "Book",
+      "bookAria": "Book {{slot}} with {{doctor}}",
+      "lunch": "Lunch break",
+      "viewAppointment": "View appointment for {{name}} at {{slot}}",
+      "token": "Token {{token}}",
+      "doctorBooked_one": "{{count}} booked",
+      "doctorBooked_other": "{{count}} booked",
+      "doctorOff": "Not in clinic"
+    },
+    "reason": {
+      "ot": "Operating theatre",
+      "rounds": "Ward rounds",
+      "half_day": "Half day",
+      "leave": "On leave"
+    },
+    "status": {
+      "booked": "Booked",
+      "arrived": "Checked in",
+      "inConsult": "In consult",
+      "completed": "Completed",
+      "noShow": "No-show"
+    },
+    "legend": {
+      "open": "Available",
+      "unavailable": "Unavailable / break"
+    },
+    "empty": {
+      "noDoctors": "No doctors match your filters.",
+      "clearFilters": "Clear filters"
+    },
+    "book": {
+      "title": "Book appointment",
+      "submit": "Book appointment",
+      "cancel": "Cancel",
+      "context": {
+        "doctor": "Doctor",
+        "department": "Department",
+        "date": "Date",
+        "time": "Time"
+      },
+      "fields": {
+        "patientName": "Patient name",
+        "patientNamePlaceholder": "Full name",
+        "mobile": "Mobile number",
+        "mrn": "UHID / MRN",
+        "mrnHint": "Leave blank for a new patient.",
+        "visitType": "Visit type",
+        "note": "Note",
+        "notePlaceholder": "Optional reason for visit"
+      },
+      "errors": {
+        "nameRequired": "Enter the patient's name.",
+        "mobileRequired": "Enter a mobile number.",
+        "mobileFormat": "Mobile number must be 10 digits (starting 6-9).",
+        "visitTypeRequired": "Select a visit type.",
+        "summary_one": "{{count}} field needs attention",
+        "summary_other": "{{count}} fields need attention",
+        "submitFailed": "Couldn't book this appointment. Check the details and try again."
+      }
+    },
+    "detail": {
+      "title": "Appointment",
+      "patient": "Patient",
+      "mobile": "Mobile",
+      "uhid": "UHID",
+      "noMrn": "Not linked",
+      "doctor": "Doctor",
+      "department": "Department",
+      "date": "Date",
+      "time": "Time",
+      "visitType": "Visit type",
+      "token": "Token",
+      "note": "Note",
+      "actions": {
+        "checkIn": "Check in",
+        "startConsult": "Start consult",
+        "complete": "Complete",
+        "markNoShow": "Mark no-show",
+        "reinstate": "Reinstate to booked",
+        "cancel": "Cancel appointment",
+        "close": "Close"
+      }
+    },
+    "cancel": {
+      "title": "Cancel appointment",
+      "body": "This will cancel the appointment for {{name}} ({{id}}) with {{doctor}} at {{time}} on {{date}}, and free the slot. This cannot be undone.",
+      "confirm": "Cancel appointment",
+      "keep": "Keep appointment"
+    }
+  },
+  "queue": {
+    "title": "Queue manager",
+    "subtitle": "OPD token queue · calling and displays",
+    "tabs": {
+      "console": "Calling console",
+      "widget": "Doctor widget",
+      "display": "Display screen"
+    },
+    "status": {
+      "waiting": "Waiting",
+      "serving": "Serving",
+      "completed": "Seen",
+      "skipped": "Skipped"
+    },
+    "priority": {
+      "normal": "Normal",
+      "senior": "Senior citizen",
+      "emergency": "Emergency"
+    },
+    "counter": {
+      "open": "Open",
+      "paused": "Paused",
+      "pause": "Pause",
+      "resume": "Resume",
+      "idle": "No patient being served",
+      "recalled_one": "Recalled {{count}} time",
+      "recalled_other": "Recalled {{count}} times"
+    },
+    "actions": {
+      "callNext": "Call next",
+      "recall": "Recall",
+      "skip": "Skip"
+    },
+    "console": {
+      "summary": "{{waiting}} waiting · {{serving}} in consult",
+      "nowServing": "Now serving",
+      "waitingHeading": "Waiting ({{count}})",
+      "noWaiting": "No patients waiting",
+      "arrived": "Arrived {{time}}",
+      "priorityOverride": "Set priority for token {{token}}",
+      "more": "+{{count}} more",
+      "seenCount": "{{count}} seen",
+      "skippedCount": "{{count}} skipped"
+    },
+    "widget": {
+      "counterLabel": "Counter",
+      "next": "Next",
+      "noNext": "No one waiting",
+      "callNextAria": "Call next patient for {{room}}"
+    },
+    "display": {
+      "title": "Now serving",
+      "upNext": "Up next",
+      "noService": "Counter idle",
+      "paused": "On a break",
+      "announce": "Token {{token}}, please proceed to {{room}}"
+    }
+  },
+  "patientBanner": {
+    "label": "Patient: {{name}}",
+    "sexShort": { "male": "M", "female": "F", "other": "O" },
+    "uhid": "UHID",
+    "abha": "ABHA",
+    "allergies": "Allergies",
+    "allergiesUnknown": "not recorded"
+  },
+  "vitals": {
+    "fields": {
+      "temp": "Temp",
+      "heartRate": "Heart rate",
+      "respRate": "Resp. rate",
+      "systolic": "Systolic BP",
+      "diastolic": "Diastolic BP",
+      "spo2": "SpO₂",
+      "bp": "Blood pressure",
+      "painScore": "Pain score",
+      "consciousness": "Consciousness",
+      "onOxygen": "Supplemental O₂",
+      "avpu": "AVPU"
+    },
+    "onOxygenShort": "On O₂",
+    "avpu": { "A": "Alert", "V": "Voice", "P": "Pain", "U": "Unresponsive" },
+    "news": {
+      "label": "NEWS {{score}}",
+      "partial": "Partial",
+      "band": { "low": "Low", "lowMedium": "Low–medium", "medium": "Medium", "high": "High" }
+    }
+  },
+  "emr": {
+    "title": "Doctor's chart",
+    "subtitle": "Attending: {{doctor}} · {{complaint}}",
+    "printChart": "Print chart",
+    "noMatches": "No matches",
+    "searching": "Searching…",
+    "tabs": {
+      "summary": "Visit summary",
+      "notes": "Clinical notes",
+      "problems": "Problem list",
+      "orders": "Orders",
+      "prescriptions": "Prescriptions"
+    },
+    "summary": {
+      "chiefComplaint": "Chief complaint",
+      "latestVitals": "Latest vitals",
+      "noVitals": "No vitals recorded yet.",
+      "activeProblems": "Active problems",
+      "noProblems": "No active problems.",
+      "activeOrders": "Active orders",
+      "noOrders": "No active orders.",
+      "activeRx": "Active medications",
+      "noRx": "No active medications.",
+      "latestNote": "Latest note",
+      "noNotes": "No notes recorded yet.",
+      "manage": "Manage",
+      "viewAll": "View all",
+      "openNotes": "Open notes",
+      "recordedAt": "Recorded {{time}}"
+    },
+    "problems": {
+      "primary": "Primary",
+      "add": "Add problem",
+      "addTitle": "Add problem",
+      "editTitle": "Edit problem",
+      "addAction": "Add problem",
+      "saveEdit": "Save changes",
+      "drawerSubtitle": "Search the diagnosis catalogue and set its status.",
+      "diagnosis": "Diagnosis",
+      "diagnosisRequired": "Select a diagnosis from the catalogue.",
+      "diagnosisHint": "Search by condition name or ICD-10 code.",
+      "searchPlaceholder": "Search diagnosis or ICD-10 code",
+      "statusLabel": "Status",
+      "primaryToggle": "Set as primary diagnosis",
+      "onsetLabel": "Onset date",
+      "onsetHint": "Optional.",
+      "onsetFormat": "Date must be DD/MM/YYYY.",
+      "noteLabel": "Clinical note",
+      "notePlaceholder": "Optional supporting detail",
+      "status": { "active": "Active", "chronic": "Chronic", "resolved": "Resolved" },
+      "filterLabel": "Filter problems by status",
+      "filter": { "all": "All", "active": "Active", "chronic": "Chronic", "resolved": "Resolved" },
+      "setPrimary": "Set as primary",
+      "resolve": "Mark resolved",
+      "reactivate": "Reactivate",
+      "edit": "Edit",
+      "delete": "Delete",
+      "emptyTitle": "No problems recorded",
+      "emptyBody": "Add the patient's active and chronic problems to build the problem list.",
+      "noMatchTitle": "No problems match this filter.",
+      "clearFilter": "Show all",
+      "col": { "problem": "Problem", "status": "Status", "onset": "Onset", "recorded": "Recorded", "actions": "Actions" },
+      "deleteTitle": "Delete problem",
+      "deleteBody": "This permanently removes “{{name}}” from the problem list. This cannot be undone.",
+      "deleteConfirm": "Delete problem"
+    },
+    "notes": {
+      "history": "Notes",
+      "new": "New note",
+      "untitled": "Untitled note",
+      "editorTitle": "Note editor",
+      "selectTitle": "No note selected",
+      "selectBody": "Choose a note from the list or start a new one.",
+      "emptyTitle": "No clinical notes",
+      "emptyBody": "Start the first note for this encounter.",
+      "titleLabel": "Note title",
+      "titlePlaceholder": "e.g. Daily progress note",
+      "templateLabel": "Template",
+      "sections": { "subjective": "Subjective", "objective": "Objective", "assessment": "Assessment", "plan": "Plan" },
+      "sectionHints": {
+        "subjective": "History, symptoms, and what the patient reports.",
+        "objective": "Examination findings, vitals, and investigation results.",
+        "assessment": "Clinical impression and diagnosis.",
+        "plan": "Investigations, treatment, and follow-up."
+      },
+      "savedAt": "Draft saved {{time}}",
+      "notSaved": "Not saved yet",
+      "saveDraft": "Save draft",
+      "sign": "Sign note",
+      "signedBanner": "Signed by {{author}} on {{time}}. Signed notes are read-only.",
+      "status": { "draft": "Draft", "signed": "Signed" },
+      "replaceTitle": "Replace note content?",
+      "replaceBody": "Applying this template replaces the text you have entered in all sections.",
+      "replaceConfirm": "Replace with template",
+      "signTitle": "Sign clinical note",
+      "signBody": "Signing finalizes this note and makes it read-only. This cannot be undone.",
+      "signConfirm": "Sign note"
+    },
+    "orders": {
+      "new": "New order",
+      "entryTitle": "Order entry",
+      "entrySubtitle": "Search a category, add to the order list, then place.",
+      "categoryLabel": "Order category",
+      "category": { "lab": "Lab", "radiology": "Radiology", "procedure": "Procedure", "nursing": "Nursing", "diet": "Diet" },
+      "searchPlaceholder": {
+        "lab": "Search lab tests",
+        "radiology": "Search imaging studies",
+        "procedure": "Search procedures",
+        "nursing": "Search nursing tasks",
+        "diet": "Search diet orders"
+      },
+      "basketTitle": "Order list",
+      "basketCount": "{{count}} in list",
+      "basketEmptyTitle": "No orders added yet",
+      "basketEmptyBody": "Use search or the quick-picks above to add orders.",
+      "place": "Place {{count}} orders",
+      "remove": "Remove {{name}}",
+      "priorityLabel": "Priority",
+      "priorityFor": "Priority for {{name}}",
+      "instructionsLabel": "Instructions",
+      "instructionsFor": "Instructions for {{name}}",
+      "instructionsPlaceholder": "Optional instructions",
+      "priority": { "routine": "Routine", "urgent": "Urgent", "stat": "STAT" },
+      "status": { "active": "Active", "in_progress": "In progress", "completed": "Completed", "cancelled": "Cancelled" },
+      "filterLabel": "Filter orders by category",
+      "filterAll": "All",
+      "orderedBy": "Ordered by {{by}} · {{time}}",
+      "cancelledReason": "Cancelled: {{reason}}",
+      "cancel": "Cancel",
+      "emptyTitle": "No orders placed",
+      "emptyBody": "Place lab, imaging, procedure, nursing, or diet orders for this patient.",
+      "noMatchTitle": "No orders in this category.",
+      "clearFilter": "Show all",
+      "cancelTitle": "Cancel order",
+      "cancelBody": "This cancels “{{name}}” for {{patient}} (UHID {{uhid}}). This cannot be undone.",
+      "keepOrder": "Keep order",
+      "cancelConfirm": "Cancel order",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Add a brief reason",
+      "reasonRequired": "A reason is required.",
+      "reasons": { "error": "Ordered in error", "duplicate": "Duplicate order", "clinicalChange": "Clinical change", "declined": "Patient declined" }
+    },
+    "rx": {
+      "prescribe": "Prescribe",
+      "add": "Add to chart",
+      "addAnother": "Add & prescribe another",
+      "builderTitle": "Prescription builder",
+      "builderSubtitle": "Search a drug, then set dose, route, frequency, and duration.",
+      "activeCount": "{{count}} active medications",
+      "drug": "Drug",
+      "drugRequired": "Select a drug from the formulary.",
+      "drugHint": "Search by generic or brand name.",
+      "drugPlaceholder": "Search drug name",
+      "allergyAlert": "Allergy alert: patient is allergic to {{allergen}}. Review before prescribing.",
+      "doseTemplates": "Dose templates",
+      "strength": "Strength",
+      "routeLabel": "Route",
+      "frequencyLabel": "Frequency",
+      "route": {
+        "PO": "Oral",
+        "IV": "Intravenous",
+        "IM": "Intramuscular",
+        "SC": "Subcutaneous",
+        "SL": "Sublingual",
+        "INH": "Inhaled",
+        "NEB": "Nebulised",
+        "PR": "Rectal",
+        "TOP": "Topical",
+        "OPH": "Ophthalmic"
+      },
+      "frequency": {
+        "STAT": "Immediately (STAT)",
+        "OD": "Once daily (OD)",
+        "BD": "Twice daily (BD)",
+        "TDS": "Three times daily (TDS)",
+        "QID": "Four times daily (QID)",
+        "Q6H": "Every 6 hours",
+        "Q8H": "Every 8 hours",
+        "HS": "At bedtime (HS)",
+        "SOS": "As needed (SOS)",
+        "AC": "Before meals (AC)",
+        "PC": "After meals (PC)",
+        "WEEKLY": "Once weekly"
+      },
+      "dose": "Dose",
+      "doseRequired": "Enter a dose.",
+      "dosePlaceholder": "e.g. 1 tab",
+      "frequencyRequired": "Select a frequency.",
+      "selectFrequency": "Select frequency",
+      "duration": "Duration",
+      "durationRequired": "Select a duration.",
+      "selectDuration": "Select duration",
+      "quantity": "Dispense quantity",
+      "quantityHint": "Optional.",
+      "quantityPlaceholder": "e.g. 10",
+      "instructions": "Instructions",
+      "instructionsPlaceholder": "e.g. After food. If fever > 38.5 °C.",
+      "previewEmpty": "Set dose, route, frequency, and duration.",
+      "prescribedBy": "Prescribed by {{by}} · {{time}}",
+      "stoppedReason": "Stopped: {{reason}}",
+      "stop": "Stop",
+      "emptyTitle": "No medications prescribed",
+      "emptyBody": "Build a prescription with the formulary and dose templates.",
+      "stopTitle": "Stop medication",
+      "stopBody": "This stops “{{drug}}” for {{patient}} (UHID {{uhid}}).",
+      "keepMed": "Keep medication",
+      "stopConfirm": "Stop medication",
+      "reasonLabel": "Reason",
+      "reasonPlaceholder": "Add a brief reason",
+      "reasonRequired": "A reason is required.",
+      "reasons": { "completed": "Course completed", "adverse": "Adverse reaction", "clinicalChange": "Clinical change", "switched": "Switched therapy" },
+      "status": { "active": "Active", "stopped": "Stopped", "completed": "Completed" }
+    }
+  },
+  "observations": {
+    "title": "Vitals & observation capture",
+    "subtitle": "Select a patient to record and review observations — NEWS2 scores as you type.",
+    "roster": {
+      "title": "Ward roster",
+      "searchPlaceholder": "Search name, bed, or UHID",
+      "count": "{{count}} patients",
+      "lastObs": "Last {{time}}",
+      "noObs": "No observations",
+      "due": "Due",
+      "noMatch": "No patients match your search."
+    },
+    "vitalsSection": "Vital signs",
+    "vitalsSectionHint": "Enter the measurements taken. A partial set can be saved.",
+    "obsSection": "Observations",
+    "obsSectionHint": "Level of consciousness, pain, and free-text notes.",
+    "recordedAt": "Recorded at",
+    "now": "Now",
+    "onOxygenLabel": "Patient on supplemental oxygen",
+    "painHint": "0 = no pain, 10 = worst pain.",
+    "notesLabel": "Notes",
+    "notesPlaceholder": "Optional observation notes",
+    "save": "Save observations",
+    "savedAt": "Saved {{time}}",
+    "errors": {
+      "summary_one": "{{count}} field needs attention",
+      "summary_other": "{{count}} fields need attention",
+      "time": "Enter a valid time (HH:mm).",
+      "temp": "Temperature must be 30–44 °C.",
+      "heartRate": "Heart rate must be 20–250 bpm.",
+      "respRate": "Respiratory rate must be 0–60 /min.",
+      "systolic": "Systolic BP must be 40–300 mmHg.",
+      "diastolic": "Diastolic BP must be 20–200 mmHg.",
+      "spo2": "SpO₂ must be 50–100%.",
+      "painScore": "Pain score must be 0–10.",
+      "atLeastOne": "Record at least one measurement."
+    },
+    "news": {
+      "title": "NEWS2",
+      "aggregate": "aggregate score",
+      "partialNote": "partial — some parameters missing",
+      "notRecorded": "—",
+      "action": {
+        "low": "Routine monitoring. Continue 12-hourly observations.",
+        "lowMedium": "Increase observation frequency. Inform the nurse in charge.",
+        "medium": "Urgent review by the ward doctor. Increase to hourly observations.",
+        "high": "Emergency assessment by the critical care team. Begin continuous monitoring."
+      }
+    },
+    "flowsheet": {
+      "title": "Recent observations",
+      "time": "Recorded",
+      "news": "NEWS2",
+      "emptyTitle": "No observations recorded",
+      "emptyBody": "Saved observation sets will appear here, newest first."
+    }
+  },
+  "diagnostics": {
+    "title": "Diagnostics",
+    "subtitle": "Laboratory and radiology worklists",
+    "tabs": {
+      "lab": "Laboratory",
+      "radiology": "Radiology"
+    },
+    "modality": {
+      "X-RAY": "X-Ray",
+      "CT": "CT",
+      "MRI": "MRI"
+    },
+    "panels": {
+      "cbc": "Complete Blood Count",
+      "lipid": "Lipid Panel",
+      "glucose": "Fasting Blood Glucose",
+      "thyroid": "Thyroid Profile (TSH)",
+      "lft": "Liver Function Test"
+    },
+    "analytes": {
+      "hemoglobin": "Haemoglobin",
+      "rbc": "RBC count",
+      "wbc": "WBC count",
+      "platelets": "Platelet count",
+      "hematocrit": "Haematocrit",
+      "cholesterol": "Total Cholesterol",
+      "triglycerides": "Triglycerides",
+      "hdl": "HDL Cholesterol",
+      "ldl": "LDL Cholesterol",
+      "glucoseFasting": "Glucose (Fasting)",
+      "tsh": "TSH",
+      "bilirubinTotal": "Total Bilirubin",
+      "sgpt": "SGPT (ALT)",
+      "sgot": "SGOT (AST)"
+    },
+    "lab": {
+      "tabs": {
+        "collection": "Pending Collection ({{count}})",
+        "entry": "Result Entry ({{count}})",
+        "signoff": "Pathologist Sign-off ({{count}})"
+      },
+      "status": {
+        "PENDING_COLLECTION": "Pending collection",
+        "PENDING_RESULT": "Result entry",
+        "TO_VERIFY": "To verify",
+        "COMPLETED": "Completed"
+      },
+      "flag": {
+        "low": "Low",
+        "high": "High",
+        "normal": "Normal"
+      },
+      "col": {
+        "patient": "Patient",
+        "uhid": "UHID",
+        "test": "Test ordered",
+        "ordered": "Ordered",
+        "status": "Status",
+        "action": "Action"
+      },
+      "preview": {
+        "test": "Test",
+        "result": "Result",
+        "reference": "Reference range",
+        "flag": "Flag"
+      },
+      "collection": {
+        "action": "Print Barcode & Collect",
+        "emptyTitle": "No samples awaiting collection",
+        "emptyBody": "Newly ordered tests will appear here for barcode printing and collection.",
+        "toastTitle": "Barcode generated",
+        "toastBody": "{{name}} · {{barcode}} — sample collected."
+      },
+      "entry": {
+        "submit": "Submit for Verification",
+        "emptyTitle": "No samples awaiting result entry",
+        "emptyBody": "Collected samples will appear here for result entry.",
+        "toastTitle": "Sent for verification",
+        "toastBody": "Results submitted to the pathologist.",
+        "errors": {
+          "required": "Enter a value.",
+          "invalid": "Enter a valid non-negative number.",
+          "summary_one": "{{count}} field needs attention",
+          "summary_other": "{{count}} fields need attention"
+        }
+      },
+      "signoff": {
+        "worklist": "Awaiting sign-off ({{count}})",
+        "emptyTitle": "Nothing to verify",
+        "emptyBody": "Entered results awaiting verification will appear here.",
+        "noSelectionTitle": "Select a result to review",
+        "noSelectionBody": "Choose a sample on the left to preview its results.",
+        "abnormalTag": "Abnormal",
+        "hasAbnormal": "Has abnormal results",
+        "approve": "Approve & Sign",
+        "recentlySigned_one": "Signed today ({{count}})",
+        "recentlySigned_other": "Signed today ({{count}})",
+        "confirmTitle": "Approve & sign report",
+        "confirmConsequence": "Once signed, this report is released to the patient record and can no longer be edited. Verify the patient before signing.",
+        "confirmAction": "Approve & sign report",
+        "toastTitle": "Report signed",
+        "toastBody": "The report has been released to the patient record."
+      }
+    },
+    "radiology": {
+      "status": {
+        "SCHEDULED": "Scheduled",
+        "REPORTING": "Reporting",
+        "SIGNED_OFF": "Signed off"
+      },
+      "filterLabel": "Filter by modality",
+      "allModalities": "All",
+      "report": "Report",
+      "reportingTitle": "Reporting",
+      "emptyTitle": "No studies scheduled",
+      "emptyBody": "Scheduled studies for the selected modality will appear here.",
+      "templateLabel": "Standard template",
+      "templateHint": "Selecting a template populates the report body. Edit as needed.",
+      "templatePlaceholder": "Start from a blank report",
+      "findingsLabel": "Findings & impression",
+      "findingsPlaceholder": "Describe the technique, findings, and impression.",
+      "finalize": "Finalize & Sign",
+      "backToEdit": "Back to edit",
+      "confirmSign": "Sign report",
+      "confirmConsequence": "Once signed, this report is released to the patient record and can no longer be edited. Verify the patient before signing.",
+      "toastTitle": "Study signed off",
+      "toastBody": "The report has been released to the patient record.",
+      "errors": {
+        "textRequired": "Enter the report findings before signing."
+      }
+    },
+    "templates": {
+      "normal_chest_xray": {
+        "label": "Normal Chest X-Ray",
+        "body": "EXAMINATION: Chest radiograph, PA view.\n\nFINDINGS:\n- Lung fields are clear with no focal consolidation, effusion, or pneumothorax.\n- Cardiac silhouette is normal in size and contour.\n- Mediastinal contours are unremarkable.\n- Bony thorax and soft tissues are normal.\n\nIMPRESSION:\nNo acute cardiopulmonary abnormality."
+      },
+      "normal_knee_mri": {
+        "label": "Standard Knee MRI",
+        "body": "EXAMINATION: MRI of the knee, multiplanar multisequence, without contrast.\n\nFINDINGS:\n- Cruciate and collateral ligaments are intact.\n- Menisci show normal morphology and signal; no tear.\n- Articular cartilage is preserved.\n- No joint effusion. Bone marrow signal is normal.\n\nIMPRESSION:\nNormal MRI of the knee."
+      },
+      "normal_ct_head": {
+        "label": "Normal CT Head",
+        "body": "EXAMINATION: CT of the head, without contrast.\n\nFINDINGS:\n- No intracranial haemorrhage, mass effect, or midline shift.\n- Grey-white differentiation is preserved.\n- Ventricles and sulci are normal for age.\n- No acute territorial infarct. Skull and visualised paranasal sinuses are clear.\n\nIMPRESSION:\nNo acute intracranial abnormality."
+      },
+      "normal_mri_brain": {
+        "label": "Standard Brain MRI",
+        "body": "EXAMINATION: MRI of the brain, multiplanar multisequence, without contrast.\n\nFINDINGS:\n- No acute infarct on diffusion-weighted imaging.\n- No intracranial haemorrhage or mass lesion.\n- Ventricular system is normal. No abnormal extra-axial collection.\n- Visualised paranasal sinuses and mastoids are clear.\n\nIMPRESSION:\nNormal MRI of the brain."
+      }
+    },
+    "viewer": {
+      "drawerTitle": "Diagnostic report",
+      "labTitle": "Laboratory Report",
+      "radiologyTitle": "Radiology Report",
+      "reportId": "Report ID: {{id}}",
+      "patient": "Patient",
+      "signedBy": "Reported by",
+      "reportedOn": "Reported on",
+      "referenceNote": "Reference ranges are method- and population-dependent. Interpret in clinical context.",
+      "electronicallySigned": "Electronically signed on {{datetime}}. No physical signature is required.",
+      "print": "Print",
+      "viewReport": "View report",
+      "notFoundTitle": "Report not available",
+      "notFoundBody": "No report was found for id {{id}}."
+    }
+  },
+  "pharmacy": {
+    "title": "Pharmacy & supply chain",
+    "subtitle": "Dispensing, store inventory and procurement",
+    "tabs": {
+      "counter": "Pharmacy counter",
+      "inventory": "Store inventory",
+      "procurement": "Procurement",
+      "patients": "Patients",
+      "reports": "Reports"
+    },
+    "field": {
+      "batch": "Batch",
+      "hsn": "HSN",
+      "gstPct": "GST {{pct}}%"
+    },
+    "batchExpiry": {
+      "expired": "Expired {{date}}",
+      "expires": "Exp {{date}}",
+      "daysLeft": "{{days}} d left"
+    },
+    "rxStatus": {
+      "pending": "Pending",
+      "partial": "Partial",
+      "fulfilled": "Fulfilled"
+    },
+    "poStatus": {
+      "draft": "Draft",
+      "pendingApproval": "Pending approval",
+      "approved": "Approved",
+      "received": "Received"
+    },
+    "stock": {
+      "expired": "Expired",
+      "expiring": "Expiring soon",
+      "low": "Low stock",
+      "healthy": "In stock"
+    },
+    "payment": {
+      "label": "Payment",
+      "cash": "Cash",
+      "upi": "UPI",
+      "card": "Card",
+      "credit": "Credit (udhaar)"
+    },
+    "totals": {
+      "subtotal": "Subtotal",
+      "discount": "Discount ({{pct}}%)",
+      "taxable": "Taxable value",
+      "cgst": "CGST",
+      "sgst": "SGST",
+      "slabDetail": "GST {{pct}}%: {{amount}}",
+      "gst": "GST (12%)",
+      "total": "Total"
+    },
+    "counter": {
+      "tabs": {
+        "emr": "EMR prescriptions",
+        "walkin": "Counter sale (walk-in)",
+        "returns": "Returns"
+      },
+      "searchPlaceholder": "Search by brand, generic, manufacturer or batch",
+      "noMatches": "No drugs match \"{{query}}\"",
+      "inStock": "{{qty}} {{unit}} in stock",
+      "outOfStock": "Out of stock",
+      "expiredBlocked": "Expired — cannot be sold",
+      "emptyCart": "No items on the bill",
+      "emptyCartHint": "Search above — ↓ then Enter adds the top result",
+      "saleComplete": "Sale {{no}} billed — {{amount}}",
+      "saleDoneTitle": "Sale billed",
+      "newSale": "New sale",
+      "billAndPrint": "Bill & print · {{amount}}"
+    },
+    "customer": {
+      "title": "Customer",
+      "name": "Customer name",
+      "mobile": "Mobile number",
+      "hint": "Enables returns lookup, refill reminders and credit (udhaar).",
+      "errName": "Customer name is required for credit (udhaar) sales.",
+      "errMobile": "Mobile number must be 10 digits.",
+      "walkIn": "Walk-in"
+    },
+    "billing": {
+      "title": "Bill",
+      "discount": "Discount",
+      "discountAria": "Bill discount percent"
+    },
+    "gst": {
+      "lineInfo": "HSN {{hsn}} · GST {{pct}}%"
+    },
+    "queue": {
+      "title": "Prescription queue",
+      "count": "{{count}} waiting",
+      "empty": "No prescriptions waiting",
+      "itemCount": "{{count}} items"
+    },
+    "cart": {
+      "drug": "Drug",
+      "prescribed": "Prescribed",
+      "stock": "Stock",
+      "dispense": "Dispense",
+      "qty": "Qty",
+      "unitPrice": "Rate",
+      "lineTotal": "Amount",
+      "remove": "Remove",
+      "substitute": "Substitute",
+      "selectPrompt": "Select a prescription from the queue to start dispensing",
+      "substitutedFrom": "Substituted for {{name}}",
+      "alreadyDispensed": "{{qty}} {{unit}} already dispensed",
+      "shortStock": "Only {{qty}} {{unit}} in stock",
+      "dispenseAria": "Dispensed quantity for {{name}}",
+      "substituteAria": "Substitute {{name}}",
+      "qtyAria": "Quantity for {{name}}",
+      "removeAria": "Remove {{name}}",
+      "dispenseAndBill": "Dispense & bill · {{amount}}"
+    },
+    "confirm": {
+      "title": "Confirm dispense",
+      "subtitle": "Verify the patient before dispensing.",
+      "confirm": "Dispense & bill",
+      "substituted": "substituted"
+    },
+    "dispensed": {
+      "title": "Dispensed",
+      "invoice": "Invoice {{no}}",
+      "patient": "Patient",
+      "items": "Items",
+      "next": "Dispense next patient"
+    },
+    "substitute": {
+      "title": "Substitute drug",
+      "subtitle": "Pick an alternative brand or generic from stock.",
+      "prescribed": "Prescribed",
+      "findReplacement": "Find a replacement",
+      "searchPlaceholder": "Search stock by brand, generic, manufacturer or batch",
+      "sameGeneric": "Same generic in stock"
+    },
+    "returns": {
+      "searchLabel": "Find bill",
+      "searchPlaceholder": "Invoice no., customer name, MRN or mobile",
+      "find": "Find",
+      "recent": "Recent:",
+      "notFound": "No bill matches \"{{query}}\"",
+      "results": "{{count}} bills match — pick one",
+      "done": "Returned {{count}} units to stock — refund {{amount}}",
+      "return": "Return",
+      "dispensed": "Dispensed",
+      "alreadyReturned": "Returned",
+      "returnQty": "Return qty",
+      "refund": "Refund",
+      "selectAria": "Select {{name}} for return",
+      "qtyAria": "Return quantity for {{name}}",
+      "fullyReturned": "Fully returned",
+      "process": "Process return",
+      "processRefund": "Process refund · {{amount}}"
+    },
+    "inv": {
+      "search": "Search",
+      "searchPlaceholder": "Search by brand, generic, manufacturer or batch",
+      "storeFilter": "Store",
+      "allStores": "All stores",
+      "filter": "Filter by status",
+      "filterAll": "All stock",
+      "filterFast": "Fast-moving",
+      "newTransfer": "New transfer",
+      "reorder": "Reorder",
+      "reorderAria": "Reorder {{name}}",
+      "reorderLow": "Reorder low stock ({{count}})",
+      "showing": "Showing {{count}} of {{total}} batches",
+      "sortNote": "Sorted by urgency — expired and near-expiry first",
+      "empty": "No items match the current filter",
+      "min": "Min {{qty}}",
+      "productTotal": "{{qty}} total · Min {{min}}",
+      "expiresIn": "in {{days}} days",
+      "expiredAgo": "expired {{days}} days ago",
+      "fastMover": "Fast-moving",
+      "slowMover": "Slow-moving",
+      "alert": {
+        "low": "Products low on stock",
+        "expiring": "Expiring within 30 days",
+        "expired": "Expired batches",
+        "slow": "Slow-moving products"
+      },
+      "kpi": {
+        "products": "products",
+        "batches": "batches",
+        "actNow": "Act now",
+        "writeOff": "Write off",
+        "review": "Review",
+        "lowAria": "{{count}} products low on stock — filter the list",
+        "expiringAria": "{{count}} batches expiring within 30 days — filter the list",
+        "expiredAria": "{{count}} expired batches — filter the list",
+        "slowAria": "{{count}} slow-moving products — filter the list"
+      },
+      "col": {
+        "item": "Item",
+        "generic": "Generic name",
+        "brand": "Brand name",
+        "batch": "Batch no",
+        "expiry": "Expiry",
+        "stock": "Current stock",
+        "sold30": "Sold (30 d)",
+        "unitPrice": "Rate",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "transfer": {
+      "title": "Stock transfer & adjustment",
+      "subtitle": "Move stock to a sub-store or record a manual adjustment.",
+      "modeTransfer": "Transfer",
+      "modeAdjust": "Adjustment",
+      "item": "Item",
+      "selectItem": "Select an item",
+      "available": "{{qty}} {{unit}} available in {{store}}",
+      "toStore": "Transfer to",
+      "selectStore": "Select a store",
+      "direction": "Adjustment",
+      "increase": "Increase",
+      "decrease": "Decrease",
+      "qty": "Quantity",
+      "reasonLabel": "Reason",
+      "selectReason": "Select a reason",
+      "note": "Note",
+      "notePlaceholder": "Optional detail for the audit trail",
+      "submitTransfer": "Transfer stock",
+      "submitAdjust": "Record adjustment",
+      "defaultTransferReason": "Transfer to {{store}}",
+      "doneTransfer": "Transferred {{qty}} {{unit}} of {{name}} to {{store}}",
+      "doneAdjust": "Adjusted {{name}} by {{sign}}{{qty}} {{unit}}",
+      "errItem": "Select an item.",
+      "errQty": "Enter a quantity of at least 1.",
+      "errStore": "Select a destination store.",
+      "errSameStore": "Choose a store different from the source.",
+      "errExceeds": "Only {{qty}} available.",
+      "errReason": "Select a reason.",
+      "reason": {
+        "breakage": "Breakage",
+        "expiry": "Expiry write-off",
+        "countMismatch": "Stock count mismatch",
+        "loss": "Theft / loss",
+        "other": "Other"
+      }
+    },
+    "po": {
+      "intro": "Purchase orders move from draft to approval, then goods receipt.",
+      "tabs": {
+        "orders": "Purchase orders",
+        "vendors": "Vendors"
+      },
+      "detailTitle": "Purchase order {{no}}",
+      "openAria": "Open purchase order {{no}}",
+      "receivedDetail": "Goods received and posted to stock. The new batches are in Store inventory.",
+      "stockContext": "In stock {{qty}} {{unit}} · Min {{min}}",
+      "create": "Create PO",
+      "createTitle": "Create purchase order",
+      "createSubtitle": "Select a vendor and add the items to order.",
+      "vendor": "Vendor",
+      "selectVendor": "Select a vendor",
+      "date": "Order date",
+      "addItems": "Add items",
+      "lineItem": "Item",
+      "rate": "Rate",
+      "orderQty": "Order qty",
+      "orderQtyAria": "Order quantity for {{name}}",
+      "lineTotal": "Line total",
+      "perUnit": "per {{unit}}",
+      "noLines": "No items added yet",
+      "total": "PO total",
+      "saveDraft": "Save draft",
+      "submitForApproval": "Submit for approval",
+      "createdDraft": "Draft {{no}} saved",
+      "createdSubmitted": "{{no}} submitted for approval",
+      "submit": "Submit for approval",
+      "approve": "Approve",
+      "receive": "Receive goods (GRN)",
+      "receivedNote": "Received",
+      "submittedNote": "Purchase order submitted for approval",
+      "approvedNote": "Purchase order approved — ready to receive",
+      "empty": "No purchase orders yet",
+      "errVendor": "Select a vendor.",
+      "errDate": "Enter a valid date (DD/MM/YYYY).",
+      "errNoLines": "Add at least one item.",
+      "errQty": "Order quantity must be at least 1.",
+      "col": {
+        "number": "PO number",
+        "vendor": "Vendor",
+        "date": "Date",
+        "items": "Items",
+        "total": "Total",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "grn": {
+      "title": "Receive goods · {{no}}",
+      "subtitle": "Reconcile the delivery from {{vendor}} against the order.",
+      "instructions": "Enter the quantity actually received, plus the supplier batch number and expiry for each line. These are mandatory for traceability.",
+      "item": "Item",
+      "ordered": "Ordered",
+      "received": "Received",
+      "batch": "Supplier batch",
+      "expiry": "Expiry",
+      "batchPlaceholder": "Batch no",
+      "receivedAria": "Received quantity for {{name}}",
+      "batchAria": "Supplier batch number for {{name}}",
+      "expiryAria": "Expiry date for {{name}}",
+      "shortShip": "Short by {{qty}} {{unit}}",
+      "overShip": "Over by {{qty}} {{unit}}",
+      "post": "Post to inventory",
+      "posted": "GRN posted for {{no}} — {{lines}} batches, {{units}} units added to stock",
+      "dateHint": "Today is {{today}}. Enter expiry as DD/MM/YYYY.",
+      "errQty": "Enter a valid quantity.",
+      "errBatch": "Batch number is required.",
+      "errExpiry": "Enter a valid expiry (DD/MM/YYYY).",
+      "errNothing": "Enter a received quantity for at least one line."
+    },
+    "vendors": {
+      "col": {
+        "vendor": "Vendor",
+        "contact": "Contact",
+        "reliability": "Reliability",
+        "openPos": "Open POs"
+      },
+      "reliability": "{{score}}/5",
+      "createPoAria": "Create purchase order for {{name}}",
+      "empty": "No vendors on record"
+    },
+    "patients": {
+      "search": "Search patients",
+      "searchPlaceholder": "Name, mobile or MRN",
+      "listAria": "Patient list",
+      "detailAria": "Patient record",
+      "noMatches": "No patients match \"{{query}}\"",
+      "emptyList": "No patients yet. Capture a name or mobile at billing to build this list.",
+      "emptyTitle": "No patient selected",
+      "emptyHint": "Search and pick a patient to see their record",
+      "mrn": "MRN {{mrn}}",
+      "noMobile": "No mobile on record",
+      "noMobileHint": "Capture a mobile number at the next billing to enable reminders.",
+      "visits": "{{count}} visits",
+      "spend": "{{amount}} lifetime",
+      "lastVisit": "Last visit {{date}}",
+      "whatsapp": "WhatsApp",
+      "sms": "SMS",
+      "refillTitle": "Refill watch",
+      "noRefills": "Nothing due for refill.",
+      "lastBought": "{{qty}} {{unit}} bought {{date}} — {{days}} days ago",
+      "remind": "Remind",
+      "remindAria": "Send refill reminder for {{item}}",
+      "refillMsg": "Hello {{name}}, a reminder from your pharmacy: your {{item}} may be running low. Reply or visit us to refill.",
+      "genericMsg": "Hello {{name}}, this is a message from your pharmacy.",
+      "historyTitle": "History",
+      "rxFrom": "Prescription — {{doctor}}",
+      "hasReturns": "Includes returned items"
+    },
+    "reports": {
+      "rangeLabel": "Period",
+      "range": {
+        "today": "Today",
+        "7d": "Last 7 days",
+        "30d": "Last 30 days"
+      },
+      "kpi": {
+        "sales": "Sales",
+        "bills": "{{count}} bills",
+        "gst": "GST collected",
+        "returns": "Returns value",
+        "expiryRisk": "Stock at expiry risk (≤90 d)",
+        "review": "Review"
+      },
+      "gstTitle": "GST summary",
+      "gst": {
+        "slab": "Slab",
+        "rate": "GST {{pct}}%",
+        "taxable": "Taxable value",
+        "cgst": "CGST",
+        "sgst": "SGST",
+        "total": "Total GST",
+        "totalRow": "Total",
+        "empty": "No sales in this period"
+      },
+      "moversTitle": "Product movement",
+      "topMovers": "Top movers",
+      "slowMovers": "Slow movers (no sales in period)",
+      "noSales": "No sales in this period.",
+      "noSlow": "Everything in stock sold in this period.",
+      "soldQty": "{{qty}} {{unit}}",
+      "onShelf": "{{qty}} {{unit}} on shelf",
+      "valueStuck": "{{amount}} tied up",
+      "registerTitle": "Sales register",
+      "register": {
+        "invoice": "Invoice",
+        "when": "Date & time",
+        "customer": "Customer",
+        "payment": "Payment",
+        "gst": "GST",
+        "total": "Total",
+        "walkIn": "Walk-in",
+        "empty": "No bills in this period"
+      },
+      "movementsTitle": "Stock movements",
+      "noMovements": "No transfers or adjustments recorded yet.",
+      "movementRoute": "{{from}} → {{to}}",
+      "movementQty": "{{qty}} units"
+    }
+  }
+}

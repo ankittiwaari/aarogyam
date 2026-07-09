@@ -1,0 +1,1591 @@
+{
+  "common": {
+    "required": "आवश्यक",
+    "signIn": "साइन इन करें",
+    "signingIn": "साइन इन हो रहा है",
+    "signOut": "साइन आउट",
+    "showPassword": "पासवर्ड दिखाएँ",
+    "hidePassword": "पासवर्ड छिपाएँ",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "search": "खोजें",
+    "updated": "अद्यतन",
+    "cancel": "रद्द करें",
+    "close": "बंद करें"
+  },
+  "app": {
+    "name": "HMS",
+    "fullName": "अस्पताल प्रबंधन प्रणाली",
+    "branch": "सेंट्रल अस्पताल · मुख्य शाखा"
+  },
+  "shell": {
+    "patientSearchPlaceholder": "नाम, UHID, या मोबाइल से रोगी खोजें",
+    "userMenuLabel": "उपयोगकर्ता मेन्यू",
+    "nav": {
+      "dashboard": "डैशबोर्ड",
+      "registration": "पंजीकरण",
+      "appointments": "अपॉइंटमेंट",
+      "queue": "कतार",
+      "ipd": "IPD",
+      "nursing": "नर्सिंग स्टेशन",
+      "observations": "ऑब्ज़र्वेशन",
+      "diagnostics": "डायग्नोस्टिक्स",
+      "discharge": "डिस्चार्ज",
+      "emr": "EMR",
+      "pharmacy": "फार्मेसी",
+      "icu": "ICU",
+      "billing": "बिलिंग",
+      "tpa": "TPA",
+      "reports": "रिपोर्ट",
+      "comingSoon": "जल्द आ रहा है"
+    }
+  },
+  "login": {
+    "title": "HMS में साइन इन करें",
+    "subtitle": "अस्पताल प्रबंधन प्रणाली",
+    "needAccess": "पहुँच चाहिए? अपने अस्पताल प्रशासक से संपर्क करें।",
+    "submitFailed": "हम आपको साइन इन नहीं कर सके। विवरण जाँचकर फिर से प्रयास करें।",
+    "identifier": {
+      "label": "ईमेल या मोबाइल नंबर",
+      "hint": "अपना अस्पताल ईमेल या 10 अंकों का मोबाइल नंबर दर्ज करें।",
+      "placeholder": "name@hospital.in या 98765 43210"
+    },
+    "password": {
+      "label": "पासवर्ड",
+      "placeholder": "अपना पासवर्ड दर्ज करें"
+    },
+    "errors": {
+      "identifierRequired": "अपना ईमेल या मोबाइल नंबर दर्ज करें।",
+      "passwordRequired": "अपना पासवर्ड दर्ज करें।",
+      "passwordTooShort": "पासवर्ड कम से कम 8 अक्षरों का होना चाहिए।",
+      "mobileFormat": "मोबाइल नंबर 10 अंकों (6-9 से शुरू) का होना चाहिए।",
+      "identifierFormat": "वैध ईमेल पता या 10 अंकों का मोबाइल नंबर दर्ज करें।"
+    }
+  },
+  "discharge": {
+    "title": "डिस्चार्ज और वित्त",
+    "subtitle": "IPD डिस्चार्ज क्लीयरेंस और चालू बिल",
+    "tabs": {
+      "board": "डिस्चार्ज क्लीयरेंस",
+      "financials": "वित्त",
+      "history": "डिस्चार्ज इतिहास"
+    },
+    "status": {
+      "pendingMedical": "चिकित्सा लंबित",
+      "pendingPharmacy": "फार्मेसी लंबित",
+      "pendingBilling": "बिलिंग लंबित",
+      "ready": "डिस्चार्ज हेतु तैयार"
+    },
+    "column": {
+      "empty": "कोई रोगी नहीं"
+    },
+    "card": {
+      "dragHandle": "रोगी को ले जाने हेतु खींचें",
+      "toggleChecklist": "क्लीयरेंस चेकलिस्ट दिखाएँ",
+      "tasksDone": "{{done}}/{{total}} कार्य पूर्ण",
+      "generateSummary": "सारांश बनाएँ",
+      "reviewSummary": "सारांश देखें",
+      "summarySigned": "सारांश हस्ताक्षरित",
+      "summaryPending": "सारांश लंबित",
+      "dischargePatient": "रोगी को डिस्चार्ज करें",
+      "tasksOutstanding": "डिस्चार्ज हेतु सभी क्लीयरेंस कार्य पूर्ण करें",
+      "summaryNotSigned": "डिस्चार्ज सारांश हस्ताक्षरित नहीं"
+    },
+    "confirm": {
+      "title": "रोगी को डिस्चार्ज करें",
+      "body": "इससे {{name}} · {{mrn}} को बेड {{bed}} से डिस्चार्ज किया जाएगा, एनकाउंटर बंद होगा और बेड खाली होगा। इसे पूर्ववत नहीं किया जा सकता।",
+      "confirm": "रोगी को डिस्चार्ज करें",
+      "summarySigned": "डिस्चार्ज सारांश हस्ताक्षरित"
+    },
+    "dischargedToday": {
+      "title": "आज डिस्चार्ज ({{count}})",
+      "at": "{{time}} पर डिस्चार्ज"
+    },
+    "checklist": {
+      "consultantSignature": "परामर्शदाता हस्ताक्षर",
+      "summaryDictated": "डिस्चार्ज सारांश तैयार",
+      "removeLines": "IV लाइन / कैथेटर हटाएँ",
+      "fitForDischarge": "डिस्चार्ज हेतु फिट प्रमाणित",
+      "reconcileMeds": "दवा मिलान",
+      "returnIvFluids": "अप्रयुक्त IV द्रव लौटाएँ",
+      "dispenseTakeHome": "घर ले जाने की दवा दें",
+      "finalBill": "अंतिम बिल तैयार",
+      "settleCoPay": "को-पे निपटाएँ",
+      "tpaApproval": "TPA अंतिम अनुमोदन",
+      "transportArranged": "परिवहन की व्यवस्था"
+    },
+    "summary": {
+      "title": "डिस्चार्ज सारांश",
+      "documentTitle": "डिस्चार्ज सारांश",
+      "patient": "रोगी",
+      "primaryDiagnosis": "प्राथमिक निदान",
+      "hospitalCourse": "अस्पताल में उपचार-क्रम",
+      "hospitalCoursePlaceholder": "प्रवास का क्रम, मुख्य हस्तक्षेप और उपचार प्रतिक्रिया लिखें।",
+      "dischargeMeds": "डिस्चार्ज दवाएँ",
+      "followUpPlan": "अनुवर्ती योजना",
+      "signFinalize": "हस्ताक्षर और अंतिम रूप दें",
+      "confirmSign": "पुष्टि करें और हस्ताक्षर करें",
+      "confirmBody": "इससे {{name}} · {{mrn}} का डिस्चार्ज सारांश अंतिम हो जाएगा और उन्हें फार्मेसी क्लीयरेंस पर भेजा जाएगा।"
+    },
+    "financials": {
+      "selectPatient": "रोगी",
+      "noData": "इस रोगी के लिए कोई वित्तीय डेटा नहीं।",
+      "runningBill": "चालू बिल",
+      "insuranceLabel": "बीमा",
+      "insurance": {
+        "pending": "प्री-ऑथ लंबित",
+        "approved": "अनुमोदित",
+        "exhausted": "समाप्त"
+      },
+      "categories": {
+        "roomRent": "कमरा किराया",
+        "pharmacy": "फार्मेसी",
+        "diagnostics": "जाँच",
+        "doctorFees": "डॉक्टर शुल्क"
+      },
+      "preAuthUsage": "प्री-ऑथराइज़ेशन उपयोग",
+      "percentOfApproved": "अनुमोदित का {{percent}}%",
+      "bill": "बिल",
+      "approved": "अनुमोदित",
+      "limitExceeded": "सीमा पार — वृद्धि का अनुरोध करें"
+    },
+    "history": {
+      "searchLabel": "खोजें",
+      "searchPlaceholder": "नाम या MRN",
+      "dispositionLabel": "डिस्चार्ज प्रकार",
+      "wardLabel": "वार्ड",
+      "all": "सभी",
+      "count": "{{total}} में से {{shown}} डिस्चार्ज दिखा रहे हैं",
+      "empty": "अभी तक कोई डिस्चार्ज दर्ज नहीं।",
+      "noMatch": "आपके फ़िल्टर से कोई डिस्चार्ज मेल नहीं खाता।",
+      "clearFilters": "फ़िल्टर साफ़ करें",
+      "view": "देखें",
+      "viewAria": "{{name}} का डिस्चार्ज सारांश देखें",
+      "los": "{{days}} दि",
+      "losFull_one": "{{count}} दिन",
+      "losFull_other": "{{count}} दिन",
+      "col": {
+        "patient": "रोगी",
+        "wardBed": "वार्ड / बेड",
+        "admitted": "भर्ती",
+        "discharged": "डिस्चार्ज",
+        "los": "अवधि",
+        "diagnosis": "प्राथमिक निदान",
+        "disposition": "डिस्चार्ज प्रकार",
+        "actions": "कार्रवाई"
+      },
+      "disposition": {
+        "routine": "सामान्य",
+        "lama": "सलाह के विरुद्ध",
+        "transferred": "स्थानांतरित",
+        "absconded": "फरार",
+        "deceased": "मृत"
+      },
+      "record": {
+        "admitted": "भर्ती",
+        "discharged": "डिस्चार्ज",
+        "lengthOfStay": "रहने की अवधि",
+        "consultant": "परामर्शदाता",
+        "disposition": "डिस्चार्ज प्रकार"
+      }
+    }
+  },
+  "nursing": {
+    "title": "नर्सिंग स्टेशन",
+    "ward": "सामान्य चिकित्सा — मंज़िल 3",
+    "shift": "दिन की पाली · 08:00–20:00",
+    "notifications_zero": "कोई सक्रिय अलर्ट नहीं",
+    "notifications_one": "1 सक्रिय अलर्ट",
+    "notifications_other": "{{count}} सक्रिय अलर्ट",
+    "tabs": {
+      "emar": "eMAR ग्रिड",
+      "vitals": "वाइटल्स फ्लोशीट",
+      "handover": "पाली हैंडओवर"
+    },
+    "alerts": {
+      "statOrder": "STAT आदेश",
+      "criticalVital": "गंभीर वाइटल",
+      "abnormalLab": "असामान्य लैब"
+    },
+    "news": {
+      "critical": "NEWS स्कोर {{score}} — गंभीर, एस्केलेट करें",
+      "normal": "NEWS स्कोर {{score}}",
+      "srCritical": "गंभीर — एस्केलेशन आवश्यक"
+    },
+    "emar": {
+      "patient": "रोगी",
+      "medication": "दवा",
+      "now": "अभी",
+      "overdue": "अतिदेय",
+      "actions": {
+        "administer": "दें",
+        "refuse": "अस्वीकृत चिह्नित करें",
+        "hold": "खुराक रोकें"
+      },
+      "status": {
+        "administered": "दी गई",
+        "refused": "अस्वीकृत",
+        "held": "रोकी गई"
+      }
+    },
+    "medDialog": {
+      "titleAdminister": "प्रशासन की पुष्टि करें",
+      "titleRefuse": "अस्वीकृति दर्ज करें",
+      "titleHold": "खुराक रोकें",
+      "bed": "बेड",
+      "confirmAdminister": "दें",
+      "confirmRefuse": "अस्वीकृत चिह्नित करें",
+      "confirmHold": "खुराक रोकें",
+      "reasonLabel": "कारण",
+      "reasonPlaceholder": "संक्षिप्त कारण जोड़ें",
+      "reasonRequired": "कारण आवश्यक है।",
+      "reasons": {
+        "declined": "रोगी ने मना किया",
+        "npo": "NPO / उपवास",
+        "clinicalHold": "क्लिनिकल होल्ड",
+        "unavailable": "दवा अनुपलब्ध",
+        "vitalsOut": "वाइटल्स सीमा से बाहर"
+      }
+    },
+    "vitals": {
+      "patient": "रोगी",
+      "temp": "तापमान",
+      "bpSystolic": "BP सिस्टोलिक",
+      "bpDiastolic": "BP डायस्टोलिक",
+      "heartRate": "HR",
+      "spo2": "SpO2",
+      "glanceHint": "वार्ड NEWS2 एक नज़र में, सबसे गंभीर पहले। पूर्ण ऑब्ज़र्वेशन दर्ज करने के लिए रोगी खोलें।",
+      "action": "कैप्चर",
+      "record": "ऑब्ज़र्वेशन दर्ज करें",
+      "recordAria": "{{name}} के लिए ऑब्ज़र्वेशन दर्ज करें"
+    },
+    "handover": {
+      "incidents": "गंभीर घटनाएँ (पिछले 12 घंटे)",
+      "pendingLabs": "लंबित STAT लैब",
+      "newAdmissions": "नई भर्तियाँ — ट्राइएज",
+      "discharges": "डिस्चार्ज हेतु निर्धारित"
+    }
+  },
+  "ipd": {
+    "bedManagement": {
+      "title": "बेड प्रबंधन",
+      "pendingAdmissions": "लंबित भर्तियाँ",
+      "pendingCount_zero": "कोई लंबित भर्ती नहीं",
+      "pendingCount_one": "1 लंबित भर्ती",
+      "pendingCount_other": "{{count}} लंबित भर्तियाँ",
+      "noAdmissions": "सभी भर्तियाँ सौंपी जा चुकी हैं।",
+      "draggable": "खींचने योग्य रोगी कार्ड",
+      "room": "कक्ष {{number}}",
+      "legendLabel": "बेड स्थिति विवरण",
+      "selectors": {
+        "floor": "मंज़िल",
+        "ward": "वार्ड"
+      },
+      "floor": {
+        "ground": "भूतल",
+        "first": "पहली मंज़िल"
+      },
+      "ward": {
+        "generalA": "सामान्य वार्ड A",
+        "generalB": "सामान्य वार्ड B",
+        "icu": "ICU",
+        "private": "निजी वार्ड"
+      },
+      "wardKind": {
+        "ICU": "ICU",
+        "PRIVATE": "निजी",
+        "SEMI_PRIVATE": "अर्ध-निजी",
+        "GENERAL": "सामान्य"
+      },
+      "legend": {
+        "vacant": "खाली",
+        "occupied": "भरा",
+        "cleaning": "सफाई",
+        "maintenance": "मरम्मत"
+      },
+      "bed": {
+        "aria": {
+          "bed": "बेड"
+        }
+      }
+    }
+  },
+  "registration": {
+    "title": "रोगी पंजीकरण",
+    "subtitle": "OPD स्वागत · नया रोगी प्रविष्टि",
+    "placeholder": {
+      "select": "चुनें"
+    },
+    "sections": {
+      "identity": {
+        "title": "रोगी पहचान",
+        "description": "नाम और जनसांख्यिकी।"
+      },
+      "contact": {
+        "title": "संपर्क",
+        "description": "मोबाइल प्राथमिक रोगी लोकेटर है और खोजने योग्य है।"
+      },
+      "visit": {
+        "title": "विज़िट",
+        "description": "यह रोगी को सही कतार में भेजेगा।"
+      },
+      "payer": {
+        "title": "भुगतानकर्ता / बिलिंग",
+        "description": "इस विज़िट के लिए बीमाकर्ता या योजना का विवरण।"
+      },
+      "identifiers": {
+        "title": "सरकारी पहचानकर्ता",
+        "description": "वैकल्पिक। आधार प्रदर्शन पर छिपा रहेगा।"
+      }
+    },
+    "fields": {
+      "honorific": {
+        "label": "उपाधि"
+      },
+      "fullName": {
+        "label": "पूरा नाम",
+        "placeholder": "कानूनी पूरा नाम"
+      },
+      "sex": {
+        "label": "लिंग",
+        "male": "पुरुष",
+        "female": "महिला",
+        "other": "अन्य"
+      },
+      "dobMode": {
+        "label": "जन्म तिथि या आयु",
+        "dob": "जन्म तिथि",
+        "age": "आयु का उपयोग करें"
+      },
+      "dob": {
+        "label": "जन्म तिथि",
+        "placeholder": "DD/MM/YYYY",
+        "estimatedNote": "अनुमानित जन्म तिथि के रूप में संग्रहीत (1 जनवरी)।"
+      },
+      "age": {
+        "label": "आयु",
+        "unit": "वर्ष"
+      },
+      "bloodGroup": {
+        "label": "रक्त समूह"
+      },
+      "mobile": {
+        "label": "मोबाइल नंबर"
+      },
+      "altMobile": {
+        "label": "वैकल्पिक मोबाइल"
+      },
+      "email": {
+        "label": "ईमेल"
+      },
+      "addressLine1": {
+        "label": "पता पंक्ति 1"
+      },
+      "addressLine2": {
+        "label": "पता पंक्ति 2"
+      },
+      "city": {
+        "label": "शहर"
+      },
+      "state": {
+        "label": "राज्य / UT",
+        "placeholder": "राज्य या UT चुनें"
+      },
+      "pin": {
+        "label": "PIN कोड"
+      },
+      "aadhaar": {
+        "label": "आधार",
+        "hint": "12 अंक। स्पष्ट प्रकटीकरण के अलावा हर जगह छिपा रहेगा।"
+      },
+      "abha": {
+        "label": "ABHA",
+        "hint": "14-अंकीय ABHA नंबर या ABHA पता (name@abdm)।"
+      },
+      "visitType": {
+        "label": "विज़िट प्रकार",
+        "placeholder": "विज़िट प्रकार चुनें"
+      },
+      "department": {
+        "label": "विभाग / विशेषज्ञता",
+        "placeholder": "विभाग चुनें"
+      },
+      "consultingDoctor": {
+        "label": "परामर्शक डॉक्टर",
+        "placeholder": "डॉक्टर चुनें",
+        "selectDepartmentFirst": "पहले विभाग चुनें।"
+      },
+      "sourceOfReferral": {
+        "label": "रेफरल का स्रोत",
+        "hint": "बाहरी डॉक्टर या क्लिनिक। वैकल्पिक।"
+      },
+      "paymentCategory": {
+        "label": "भुगतान श्रेणी",
+        "placeholder": "भुगतान श्रेणी चुनें"
+      },
+      "payerName": {
+        "label": "मुख्य भुगतानकर्ता / TPA",
+        "hint": "बीमाकर्ता, कॉर्पोरेट प्रायोजक, या सरकारी योजना का नाम।"
+      },
+      "policyMemberId": {
+        "label": "पॉलिसी / सदस्य ID"
+      }
+    },
+    "options": {
+      "visitType": {
+        "new_patient": "नया रोगी",
+        "follow_up": "फॉलो-अप",
+        "post_op": "पोस्ट-ऑप",
+        "walk_in": "वॉक-इन",
+        "referral": "रेफरल"
+      },
+      "department": {
+        "general_medicine": "सामान्य चिकित्सा",
+        "orthopaedics": "अस्थि रोग",
+        "cardiology": "हृदय रोग",
+        "paediatrics": "बाल रोग",
+        "obgyn": "स्त्री एवं प्रसूति रोग",
+        "ent": "ENT",
+        "dermatology": "त्वचा रोग",
+        "ophthalmology": "नेत्र रोग",
+        "neurology": "तंत्रिका रोग",
+        "gastroenterology": "गैस्ट्रो"
+      },
+      "paymentCategory": {
+        "cash": "नकद / स्वयं भुगतान",
+        "private_insurance": "निजी बीमा",
+        "corporate_scheme": "कॉर्पोरेट / नियोक्ता योजना",
+        "government_scheme": "सरकारी योजना"
+      }
+    },
+    "actions": {
+      "save": "रोगी पंजीकृत करें",
+      "saveAndAnother": "सहेजें और एक और जोड़ें",
+      "saveAndPrint": "सहेजें और स्लिप प्रिंट करें",
+      "cancel": "रद्द करें"
+    },
+    "slip": {
+      "title": "रोगी पंजीकरण स्लिप",
+      "tba": "बाद में सौंपा जाएगा",
+      "uhid": "UHID",
+      "token": "टोकन",
+      "dateTime": "तारीख / समय",
+      "name": "नाम",
+      "ageSex": "आयु / लिंग",
+      "mobile": "मोबाइल",
+      "visit": "विज़िट",
+      "department": "विभाग",
+      "doctor": "डॉक्टर",
+      "referral": "रेफरल",
+      "address": "पता",
+      "note": "कृपया हर अगली विज़िट पर यह स्लिप लाएँ।"
+    },
+    "errors": {
+      "summary_one": "{{count}} फ़ील्ड पर ध्यान देने की आवश्यकता है",
+      "summary_other": "{{count}} फ़ील्ड पर ध्यान देने की आवश्यकता है",
+      "submitFailed": "रोगी सहेजा नहीं जा सका। प्रविष्टियों की जाँच करें और पुनः प्रयास करें।",
+      "fullNameRequired": "रोगी का पूरा नाम दर्ज करें।",
+      "sexRequired": "रोगी का लिंग चुनें।",
+      "dobRequired": "जन्म तिथि दर्ज करें।",
+      "dobFormat": "तारीख DD/MM/YYYY प्रारूप में होनी चाहिए।",
+      "dobFuture": "जन्म तिथि भविष्य में नहीं हो सकती।",
+      "ageRequired": "रोगी की आयु दर्ज करें।",
+      "ageRange": "आयु 0 से 150 के बीच पूर्णांक होनी चाहिए।",
+      "mobileRequired": "मोबाइल नंबर दर्ज करें।",
+      "mobileFormat": "मोबाइल नंबर 10 अंकों (6-9 से शुरू) का होना चाहिए।",
+      "altMobileFormat": "वैकल्पिक मोबाइल 10 अंकों (6-9 से शुरू) का होना चाहिए।",
+      "emailFormat": "वैध ईमेल पता दर्ज करें।",
+      "addressLine1Required": "गली का पता दर्ज करें।",
+      "cityRequired": "शहर दर्ज करें।",
+      "stateRequired": "राज्य या केंद्र शासित प्रदेश चुनें।",
+      "pinFormat": "PIN कोड 6 अंकों का होना चाहिए।",
+      "aadhaarFormat": "आधार 12 अंकों का होना चाहिए।",
+      "abhaFormat": "14-अंकीय ABHA नंबर या ABHA पता (name@abdm) दर्ज करें।",
+      "visitTypeRequired": "विज़िट प्रकार चुनें।",
+      "departmentRequired": "विभाग चुनें।",
+      "consultingDoctorRequired": "परामर्शक डॉक्टर चुनें।",
+      "consultingDoctorMismatch": "यह डॉक्टर चुने गए विभाग में नहीं है।",
+      "paymentCategoryRequired": "भुगतान श्रेणी चुनें।",
+      "payerNameRequired": "बीमाकर्ता, प्रायोजक, या योजना का नाम दर्ज करें।",
+      "policyMemberIdRequired": "पॉलिसी या सदस्य ID दर्ज करें।"
+    }
+  },
+  "dashboard": {
+    "admin": {
+      "title": "अस्पताल अवलोकन",
+      "subtitle": "प्रशासक डैशबोर्ड",
+      "range": {
+        "today": "आज",
+        "week": "इस सप्ताह",
+        "month": "इस माह"
+      },
+      "kpi": {
+        "occupancy": "बेड अधिभोग",
+        "occupancyUnit": "%",
+        "admissions": "आज के भर्ती",
+        "discharges": "आज के डिस्चार्ज",
+        "revenue": "आज का राजस्व",
+        "alos": "औसत प्रवास अवधि",
+        "alosUnit": "दिन",
+        "tpaPending": "लंबित TPA अनुमोदन",
+        "vsYesterday": "कल की तुलना में"
+      },
+      "charts": {
+        "flow": "भर्ती बनाम डिस्चार्ज · पिछले 14 दिन",
+        "admissions": "भर्ती",
+        "discharges": "डिस्चार्ज",
+        "revenueByDept": "विभाग द्वारा राजस्व · इस सप्ताह",
+        "noData": "इस अवधि के लिए कोई डेटा नहीं है।"
+      },
+      "status": {
+        "stable": "सीमा के भीतर",
+        "caution": "ध्यान दें",
+        "critical": "सीमा से ऊपर"
+      }
+    }
+  },
+  "appointments": {
+    "title": "अपॉइंटमेंट शेड्यूलर",
+    "subtitle": "OPD रिसेप्शन · डॉक्टर / समय-स्लॉट बोर्ड",
+    "view": {
+      "board": "बोर्ड",
+      "day": "दिन सूची"
+    },
+    "day": {
+      "doctorLabel": "डॉक्टर"
+    },
+    "toolbar": {
+      "previousDay": "पिछला दिन",
+      "nextDay": "अगला दिन",
+      "today": "आज",
+      "departmentLabel": "विभाग",
+      "allDepartments": "सभी विभाग",
+      "doctorSearchLabel": "डॉक्टर खोजें",
+      "doctorSearchPlaceholder": "डॉक्टर का नाम",
+      "summary": "{{booked}} बुक · {{open}} उपलब्ध"
+    },
+    "grid": {
+      "doctorColumn": "डॉक्टर",
+      "now": "अभी",
+      "book": "बुक करें",
+      "bookAria": "{{doctor}} के साथ {{slot}} बुक करें",
+      "lunch": "भोजन अवकाश",
+      "viewAppointment": "{{slot}} पर {{name}} की अपॉइंटमेंट देखें",
+      "token": "टोकन {{token}}",
+      "doctorBooked_one": "{{count}} बुक",
+      "doctorBooked_other": "{{count}} बुक",
+      "doctorOff": "क्लिनिक में नहीं"
+    },
+    "reason": {
+      "ot": "ऑपरेशन थिएटर",
+      "rounds": "वार्ड राउंड",
+      "half_day": "आधा दिन",
+      "leave": "अवकाश पर"
+    },
+    "status": {
+      "booked": "बुक किया गया",
+      "arrived": "चेक-इन",
+      "inConsult": "परामर्श में",
+      "completed": "पूर्ण",
+      "noShow": "अनुपस्थित"
+    },
+    "legend": {
+      "open": "उपलब्ध",
+      "unavailable": "अनुपलब्ध / अवकाश"
+    },
+    "empty": {
+      "noDoctors": "आपके फ़िल्टर से कोई डॉक्टर मेल नहीं खाता।",
+      "clearFilters": "फ़िल्टर साफ़ करें"
+    },
+    "book": {
+      "title": "अपॉइंटमेंट बुक करें",
+      "submit": "अपॉइंटमेंट बुक करें",
+      "cancel": "रद्द करें",
+      "context": {
+        "doctor": "डॉक्टर",
+        "department": "विभाग",
+        "date": "तारीख़",
+        "time": "समय"
+      },
+      "fields": {
+        "patientName": "रोगी का नाम",
+        "patientNamePlaceholder": "पूरा नाम",
+        "mobile": "मोबाइल नंबर",
+        "mrn": "UHID / MRN",
+        "mrnHint": "नए रोगी के लिए खाली छोड़ें।",
+        "visitType": "विज़िट प्रकार",
+        "note": "टिप्पणी",
+        "notePlaceholder": "विज़िट का वैकल्पिक कारण"
+      },
+      "errors": {
+        "nameRequired": "रोगी का नाम दर्ज करें।",
+        "mobileRequired": "मोबाइल नंबर दर्ज करें।",
+        "mobileFormat": "मोबाइल नंबर 10 अंकों (6-9 से शुरू) का होना चाहिए।",
+        "visitTypeRequired": "विज़िट प्रकार चुनें।",
+        "summary_one": "{{count}} फ़ील्ड पर ध्यान देना आवश्यक है",
+        "summary_other": "{{count}} फ़ील्ड पर ध्यान देना आवश्यक है",
+        "submitFailed": "यह अपॉइंटमेंट बुक नहीं हो सकी। विवरण जाँचकर फिर से प्रयास करें।"
+      }
+    },
+    "detail": {
+      "title": "अपॉइंटमेंट",
+      "patient": "रोगी",
+      "mobile": "मोबाइल",
+      "uhid": "UHID",
+      "noMrn": "लिंक नहीं है",
+      "doctor": "डॉक्टर",
+      "department": "विभाग",
+      "date": "तारीख़",
+      "time": "समय",
+      "visitType": "विज़िट प्रकार",
+      "token": "टोकन",
+      "note": "टिप्पणी",
+      "actions": {
+        "checkIn": "चेक-इन करें",
+        "startConsult": "परामर्श शुरू करें",
+        "complete": "पूर्ण करें",
+        "markNoShow": "अनुपस्थित चिह्नित करें",
+        "reinstate": "पुनः बुक में लाएँ",
+        "cancel": "अपॉइंटमेंट रद्द करें",
+        "close": "बंद करें"
+      }
+    },
+    "cancel": {
+      "title": "अपॉइंटमेंट रद्द करें",
+      "body": "इससे {{date}} को {{time}} पर {{doctor}} के साथ {{name}} ({{id}}) की अपॉइंटमेंट रद्द हो जाएगी और स्लॉट खाली हो जाएगा। इसे पूर्ववत नहीं किया जा सकता।",
+      "confirm": "अपॉइंटमेंट रद्द करें",
+      "keep": "अपॉइंटमेंट रखें"
+    }
+  },
+  "queue": {
+    "title": "कतार प्रबंधक",
+    "subtitle": "OPD टोकन कतार · कॉलिंग और डिस्प्ले",
+    "tabs": {
+      "console": "कॉलिंग कंसोल",
+      "widget": "डॉक्टर विजेट",
+      "display": "डिस्प्ले स्क्रीन"
+    },
+    "status": {
+      "waiting": "प्रतीक्षारत",
+      "serving": "सेवा में",
+      "completed": "देखा गया",
+      "skipped": "छोड़ा गया"
+    },
+    "priority": {
+      "normal": "सामान्य",
+      "senior": "वरिष्ठ नागरिक",
+      "emergency": "आपातकालीन"
+    },
+    "counter": {
+      "open": "खुला",
+      "paused": "रोका गया",
+      "pause": "रोकें",
+      "resume": "फिर शुरू करें",
+      "idle": "कोई रोगी सेवा में नहीं",
+      "recalled_one": "{{count}} बार फिर बुलाया",
+      "recalled_other": "{{count}} बार फिर बुलाया"
+    },
+    "actions": {
+      "callNext": "अगला बुलाएँ",
+      "recall": "फिर बुलाएँ",
+      "skip": "छोड़ें"
+    },
+    "console": {
+      "summary": "{{waiting}} प्रतीक्षारत · {{serving}} परामर्श में",
+      "nowServing": "अभी सेवा में",
+      "waitingHeading": "प्रतीक्षारत ({{count}})",
+      "noWaiting": "कोई रोगी प्रतीक्षारत नहीं",
+      "arrived": "आगमन {{time}}",
+      "priorityOverride": "टोकन {{token}} के लिए प्राथमिकता सेट करें",
+      "more": "+{{count}} और",
+      "seenCount": "{{count}} देखे गए",
+      "skippedCount": "{{count}} छोड़े गए"
+    },
+    "widget": {
+      "counterLabel": "काउंटर",
+      "next": "अगला",
+      "noNext": "कोई प्रतीक्षारत नहीं",
+      "callNextAria": "{{room}} के लिए अगला रोगी बुलाएँ"
+    },
+    "display": {
+      "title": "अभी सेवा में",
+      "upNext": "अगली बारी",
+      "noService": "काउंटर निष्क्रिय",
+      "paused": "विराम पर",
+      "announce": "टोकन {{token}}, कृपया {{room}} पर पधारें"
+    }
+  },
+  "patientBanner": {
+    "label": "रोगी: {{name}}",
+    "sexShort": { "male": "पु", "female": "म", "other": "अन्य" },
+    "uhid": "UHID",
+    "abha": "ABHA",
+    "allergies": "एलर्जी",
+    "allergiesUnknown": "दर्ज नहीं"
+  },
+  "vitals": {
+    "fields": {
+      "temp": "तापमान",
+      "heartRate": "हृदय गति",
+      "respRate": "श्वसन दर",
+      "systolic": "सिस्टोलिक BP",
+      "diastolic": "डायस्टोलिक BP",
+      "spo2": "SpO₂",
+      "bp": "रक्तचाप",
+      "painScore": "दर्द स्कोर",
+      "consciousness": "चेतना स्तर",
+      "onOxygen": "अतिरिक्त O₂",
+      "avpu": "AVPU"
+    },
+    "onOxygenShort": "O₂ पर",
+    "avpu": { "A": "सतर्क", "V": "आवाज़", "P": "दर्द", "U": "अनुत्तरदायी" },
+    "news": {
+      "label": "NEWS {{score}}",
+      "partial": "आंशिक",
+      "band": { "low": "कम", "lowMedium": "कम–मध्यम", "medium": "मध्यम", "high": "उच्च" }
+    }
+  },
+  "emr": {
+    "title": "डॉक्टर चार्ट",
+    "subtitle": "उपचारक: {{doctor}} · {{complaint}}",
+    "printChart": "चार्ट प्रिंट करें",
+    "noMatches": "कोई मिलान नहीं",
+    "searching": "खोज रहे हैं…",
+    "tabs": {
+      "summary": "विज़िट सारांश",
+      "notes": "क्लिनिकल नोट्स",
+      "problems": "समस्या सूची",
+      "orders": "ऑर्डर",
+      "prescriptions": "प्रिस्क्रिप्शन"
+    },
+    "summary": {
+      "chiefComplaint": "मुख्य शिकायत",
+      "latestVitals": "नवीनतम वाइटल्स",
+      "noVitals": "अभी तक कोई वाइटल्स दर्ज नहीं।",
+      "activeProblems": "सक्रिय समस्याएँ",
+      "noProblems": "कोई सक्रिय समस्या नहीं।",
+      "activeOrders": "सक्रिय ऑर्डर",
+      "noOrders": "कोई सक्रिय ऑर्डर नहीं।",
+      "activeRx": "सक्रिय दवाएँ",
+      "noRx": "कोई सक्रिय दवा नहीं।",
+      "latestNote": "नवीनतम नोट",
+      "noNotes": "अभी तक कोई नोट दर्ज नहीं।",
+      "manage": "प्रबंधित करें",
+      "viewAll": "सभी देखें",
+      "openNotes": "नोट्स खोलें",
+      "recordedAt": "दर्ज किया गया {{time}}"
+    },
+    "problems": {
+      "primary": "प्राथमिक",
+      "add": "समस्या जोड़ें",
+      "addTitle": "समस्या जोड़ें",
+      "editTitle": "समस्या संपादित करें",
+      "addAction": "समस्या जोड़ें",
+      "saveEdit": "परिवर्तन सहेजें",
+      "drawerSubtitle": "निदान सूची खोजें और उसकी स्थिति सेट करें।",
+      "diagnosis": "निदान",
+      "diagnosisRequired": "सूची से एक निदान चुनें।",
+      "diagnosisHint": "रोग के नाम या ICD-10 कोड से खोजें।",
+      "searchPlaceholder": "निदान या ICD-10 कोड खोजें",
+      "statusLabel": "स्थिति",
+      "primaryToggle": "प्राथमिक निदान के रूप में सेट करें",
+      "onsetLabel": "प्रारंभ तिथि",
+      "onsetHint": "वैकल्पिक।",
+      "onsetFormat": "तिथि DD/MM/YYYY होनी चाहिए।",
+      "noteLabel": "क्लिनिकल नोट",
+      "notePlaceholder": "वैकल्पिक सहायक विवरण",
+      "status": { "active": "सक्रिय", "chronic": "दीर्घकालिक", "resolved": "हल हुआ" },
+      "filterLabel": "स्थिति के अनुसार समस्याएँ फ़िल्टर करें",
+      "filter": { "all": "सभी", "active": "सक्रिय", "chronic": "दीर्घकालिक", "resolved": "हल हुआ" },
+      "setPrimary": "प्राथमिक बनाएँ",
+      "resolve": "हल चिह्नित करें",
+      "reactivate": "पुनः सक्रिय करें",
+      "edit": "संपादित करें",
+      "delete": "हटाएँ",
+      "emptyTitle": "कोई समस्या दर्ज नहीं",
+      "emptyBody": "समस्या सूची बनाने के लिए रोगी की सक्रिय और दीर्घकालिक समस्याएँ जोड़ें।",
+      "noMatchTitle": "इस फ़िल्टर से कोई समस्या मेल नहीं खाती।",
+      "clearFilter": "सभी दिखाएँ",
+      "col": { "problem": "समस्या", "status": "स्थिति", "onset": "प्रारंभ", "recorded": "दर्ज", "actions": "क्रियाएँ" },
+      "deleteTitle": "समस्या हटाएँ",
+      "deleteBody": "यह “{{name}}” को समस्या सूची से स्थायी रूप से हटा देगा। इसे वापस नहीं किया जा सकता।",
+      "deleteConfirm": "समस्या हटाएँ"
+    },
+    "notes": {
+      "history": "नोट्स",
+      "new": "नया नोट",
+      "untitled": "बिना शीर्षक नोट",
+      "editorTitle": "नोट एडिटर",
+      "selectTitle": "कोई नोट चयनित नहीं",
+      "selectBody": "सूची से एक नोट चुनें या नया शुरू करें।",
+      "emptyTitle": "कोई क्लिनिकल नोट नहीं",
+      "emptyBody": "इस एनकाउंटर का पहला नोट शुरू करें।",
+      "titleLabel": "नोट शीर्षक",
+      "titlePlaceholder": "जैसे दैनिक प्रगति नोट",
+      "templateLabel": "टेम्पलेट",
+      "sections": { "subjective": "व्यक्तिपरक", "objective": "वस्तुपरक", "assessment": "मूल्यांकन", "plan": "योजना" },
+      "sectionHints": {
+        "subjective": "इतिहास, लक्षण, और रोगी की बताई बातें।",
+        "objective": "परीक्षण निष्कर्ष, वाइटल्स, और जाँच परिणाम।",
+        "assessment": "क्लिनिकल प्रभाव और निदान।",
+        "plan": "जाँच, उपचार, और फ़ॉलो-अप।"
+      },
+      "savedAt": "ड्राफ़्ट सहेजा {{time}}",
+      "notSaved": "अभी तक सहेजा नहीं",
+      "saveDraft": "ड्राफ़्ट सहेजें",
+      "sign": "नोट साइन करें",
+      "signedBanner": "{{author}} द्वारा {{time}} को साइन किया गया। साइन किए नोट केवल पढ़ने योग्य हैं।",
+      "status": { "draft": "ड्राफ़्ट", "signed": "साइन किया" },
+      "replaceTitle": "नोट सामग्री बदलें?",
+      "replaceBody": "यह टेम्पलेट लागू करने से सभी अनुभागों में दर्ज किया गया टेक्स्ट बदल जाएगा।",
+      "replaceConfirm": "टेम्पलेट से बदलें",
+      "signTitle": "क्लिनिकल नोट साइन करें",
+      "signBody": "साइन करने से यह नोट अंतिम हो जाता है और केवल पढ़ने योग्य बन जाता है। इसे वापस नहीं किया जा सकता।",
+      "signConfirm": "नोट साइन करें"
+    },
+    "orders": {
+      "new": "नया ऑर्डर",
+      "entryTitle": "ऑर्डर एंट्री",
+      "entrySubtitle": "एक श्रेणी खोजें, ऑर्डर सूची में जोड़ें, फिर प्लेस करें।",
+      "categoryLabel": "ऑर्डर श्रेणी",
+      "category": { "lab": "लैब", "radiology": "रेडियोलॉजी", "procedure": "प्रक्रिया", "nursing": "नर्सिंग", "diet": "आहार" },
+      "searchPlaceholder": {
+        "lab": "लैब टेस्ट खोजें",
+        "radiology": "इमेजिंग अध्ययन खोजें",
+        "procedure": "प्रक्रियाएँ खोजें",
+        "nursing": "नर्सिंग कार्य खोजें",
+        "diet": "आहार ऑर्डर खोजें"
+      },
+      "basketTitle": "ऑर्डर सूची",
+      "basketCount": "सूची में {{count}}",
+      "basketEmptyTitle": "अभी तक कोई ऑर्डर नहीं जोड़ा",
+      "basketEmptyBody": "ऑर्डर जोड़ने के लिए ऊपर खोज या क्विक-पिक का उपयोग करें।",
+      "place": "{{count}} ऑर्डर प्लेस करें",
+      "remove": "{{name}} हटाएँ",
+      "priorityLabel": "प्राथमिकता",
+      "priorityFor": "{{name}} के लिए प्राथमिकता",
+      "instructionsLabel": "निर्देश",
+      "instructionsFor": "{{name}} के लिए निर्देश",
+      "instructionsPlaceholder": "वैकल्पिक निर्देश",
+      "priority": { "routine": "सामान्य", "urgent": "तत्काल", "stat": "STAT" },
+      "status": { "active": "सक्रिय", "in_progress": "प्रगति में", "completed": "पूर्ण", "cancelled": "रद्द" },
+      "filterLabel": "श्रेणी के अनुसार ऑर्डर फ़िल्टर करें",
+      "filterAll": "सभी",
+      "orderedBy": "{{by}} द्वारा ऑर्डर · {{time}}",
+      "cancelledReason": "रद्द: {{reason}}",
+      "cancel": "रद्द करें",
+      "emptyTitle": "कोई ऑर्डर नहीं दिया गया",
+      "emptyBody": "इस रोगी के लिए लैब, इमेजिंग, प्रक्रिया, नर्सिंग, या आहार ऑर्डर दें।",
+      "noMatchTitle": "इस श्रेणी में कोई ऑर्डर नहीं।",
+      "clearFilter": "सभी दिखाएँ",
+      "cancelTitle": "ऑर्डर रद्द करें",
+      "cancelBody": "यह {{patient}} (UHID {{uhid}}) के लिए “{{name}}” रद्द कर देगा। इसे वापस नहीं किया जा सकता।",
+      "keepOrder": "ऑर्डर रखें",
+      "cancelConfirm": "ऑर्डर रद्द करें",
+      "reasonLabel": "कारण",
+      "reasonPlaceholder": "संक्षिप्त कारण जोड़ें",
+      "reasonRequired": "कारण आवश्यक है।",
+      "reasons": { "error": "गलती से ऑर्डर", "duplicate": "डुप्लिकेट ऑर्डर", "clinicalChange": "क्लिनिकल बदलाव", "declined": "रोगी ने मना किया" }
+    },
+    "rx": {
+      "prescribe": "प्रिस्क्राइब करें",
+      "add": "चार्ट में जोड़ें",
+      "addAnother": "जोड़ें और अगली प्रिस्क्राइब करें",
+      "builderTitle": "प्रिस्क्रिप्शन बिल्डर",
+      "builderSubtitle": "दवा खोजें, फिर डोज़, मार्ग, आवृत्ति, और अवधि सेट करें।",
+      "activeCount": "{{count}} सक्रिय दवाएँ",
+      "drug": "दवा",
+      "drugRequired": "फ़ॉर्मुलरी से एक दवा चुनें।",
+      "drugHint": "जेनेरिक या ब्रांड नाम से खोजें।",
+      "drugPlaceholder": "दवा का नाम खोजें",
+      "allergyAlert": "एलर्जी चेतावनी: रोगी को {{allergen}} से एलर्जी है। प्रिस्क्राइब करने से पहले समीक्षा करें।",
+      "doseTemplates": "डोज़ टेम्पलेट",
+      "strength": "स्ट्रेंथ",
+      "routeLabel": "मार्ग",
+      "frequencyLabel": "आवृत्ति",
+      "route": {
+        "PO": "मौखिक",
+        "IV": "अंतःशिरा",
+        "IM": "इंट्रामस्क्युलर",
+        "SC": "सबक्यूटेनियस",
+        "SL": "सबलिंगुअल",
+        "INH": "इन्हेल्ड",
+        "NEB": "नेब्युलाइज़्ड",
+        "PR": "रेक्टल",
+        "TOP": "सामयिक",
+        "OPH": "नेत्र"
+      },
+      "frequency": {
+        "STAT": "तुरंत (STAT)",
+        "OD": "दिन में एक बार (OD)",
+        "BD": "दिन में दो बार (BD)",
+        "TDS": "दिन में तीन बार (TDS)",
+        "QID": "दिन में चार बार (QID)",
+        "Q6H": "हर 6 घंटे",
+        "Q8H": "हर 8 घंटे",
+        "HS": "सोते समय (HS)",
+        "SOS": "आवश्यकता पर (SOS)",
+        "AC": "भोजन से पहले (AC)",
+        "PC": "भोजन के बाद (PC)",
+        "WEEKLY": "साप्ताहिक एक बार"
+      },
+      "dose": "डोज़",
+      "doseRequired": "डोज़ दर्ज करें।",
+      "dosePlaceholder": "जैसे 1 टैब",
+      "frequencyRequired": "आवृत्ति चुनें।",
+      "selectFrequency": "आवृत्ति चुनें",
+      "duration": "अवधि",
+      "durationRequired": "अवधि चुनें।",
+      "selectDuration": "अवधि चुनें",
+      "quantity": "वितरण मात्रा",
+      "quantityHint": "वैकल्पिक।",
+      "quantityPlaceholder": "जैसे 10",
+      "instructions": "निर्देश",
+      "instructionsPlaceholder": "जैसे भोजन के बाद। यदि बुखार > 38.5 °C।",
+      "previewEmpty": "डोज़, मार्ग, आवृत्ति, और अवधि सेट करें।",
+      "prescribedBy": "{{by}} द्वारा प्रिस्क्राइब · {{time}}",
+      "stoppedReason": "रोका गया: {{reason}}",
+      "stop": "रोकें",
+      "emptyTitle": "कोई दवा प्रिस्क्राइब नहीं की गई",
+      "emptyBody": "फ़ॉर्मुलरी और डोज़ टेम्पलेट से प्रिस्क्रिप्शन बनाएँ।",
+      "stopTitle": "दवा रोकें",
+      "stopBody": "यह {{patient}} (UHID {{uhid}}) के लिए “{{drug}}” रोक देगा।",
+      "keepMed": "दवा रखें",
+      "stopConfirm": "दवा रोकें",
+      "reasonLabel": "कारण",
+      "reasonPlaceholder": "संक्षिप्त कारण जोड़ें",
+      "reasonRequired": "कारण आवश्यक है।",
+      "reasons": { "completed": "कोर्स पूर्ण", "adverse": "प्रतिकूल प्रतिक्रिया", "clinicalChange": "क्लिनिकल बदलाव", "switched": "थेरेपी बदली" },
+      "status": { "active": "सक्रिय", "stopped": "रोका गया", "completed": "पूर्ण" }
+    }
+  },
+  "observations": {
+    "title": "वाइटल्स और ऑब्ज़र्वेशन कैप्चर",
+    "subtitle": "ऑब्ज़र्वेशन दर्ज और समीक्षा करने के लिए रोगी चुनें — टाइप करते ही NEWS2 स्कोर होता है।",
+    "roster": {
+      "title": "वार्ड रोस्टर",
+      "searchPlaceholder": "नाम, बेड, या UHID खोजें",
+      "count": "{{count}} रोगी",
+      "lastObs": "अंतिम {{time}}",
+      "noObs": "कोई ऑब्ज़र्वेशन नहीं",
+      "due": "देय",
+      "noMatch": "आपकी खोज से कोई रोगी मेल नहीं खाता।"
+    },
+    "vitalsSection": "वाइटल साइन",
+    "vitalsSectionHint": "लिए गए माप दर्ज करें। आंशिक सेट सहेजा जा सकता है।",
+    "obsSection": "ऑब्ज़र्वेशन",
+    "obsSectionHint": "चेतना स्तर, दर्द, और मुक्त-टेक्स्ट नोट्स।",
+    "recordedAt": "दर्ज समय",
+    "now": "अभी",
+    "onOxygenLabel": "रोगी अतिरिक्त ऑक्सीजन पर है",
+    "painHint": "0 = कोई दर्द नहीं, 10 = सबसे तीव्र दर्द।",
+    "notesLabel": "नोट्स",
+    "notesPlaceholder": "वैकल्पिक ऑब्ज़र्वेशन नोट्स",
+    "save": "ऑब्ज़र्वेशन सहेजें",
+    "savedAt": "सहेजा गया {{time}}",
+    "errors": {
+      "summary_one": "{{count}} फ़ील्ड पर ध्यान दें",
+      "summary_other": "{{count}} फ़ील्ड पर ध्यान दें",
+      "time": "वैध समय दर्ज करें (HH:mm)।",
+      "temp": "तापमान 30–44 °C होना चाहिए।",
+      "heartRate": "हृदय गति 20–250 bpm होनी चाहिए।",
+      "respRate": "श्वसन दर 0–60 /min होनी चाहिए।",
+      "systolic": "सिस्टोलिक BP 40–300 mmHg होना चाहिए।",
+      "diastolic": "डायस्टोलिक BP 20–200 mmHg होना चाहिए।",
+      "spo2": "SpO₂ 50–100% होना चाहिए।",
+      "painScore": "दर्द स्कोर 0–10 होना चाहिए।",
+      "atLeastOne": "कम से कम एक माप दर्ज करें।"
+    },
+    "news": {
+      "title": "NEWS2",
+      "aggregate": "कुल स्कोर",
+      "partialNote": "आंशिक — कुछ पैरामीटर अनुपस्थित",
+      "notRecorded": "—",
+      "action": {
+        "low": "सामान्य निगरानी। हर 12 घंटे ऑब्ज़र्वेशन जारी रखें।",
+        "lowMedium": "ऑब्ज़र्वेशन की आवृत्ति बढ़ाएँ। प्रभारी नर्स को सूचित करें।",
+        "medium": "वार्ड डॉक्टर द्वारा तत्काल समीक्षा। हर घंटे ऑब्ज़र्वेशन तक बढ़ाएँ।",
+        "high": "क्रिटिकल केयर टीम द्वारा आपातकालीन मूल्यांकन। सतत निगरानी शुरू करें।"
+      }
+    },
+    "flowsheet": {
+      "title": "हाल के ऑब्ज़र्वेशन",
+      "time": "दर्ज",
+      "news": "NEWS2",
+      "emptyTitle": "कोई ऑब्ज़र्वेशन दर्ज नहीं",
+      "emptyBody": "सहेजे गए ऑब्ज़र्वेशन सेट यहाँ नवीनतम पहले दिखेंगे।"
+    }
+  },
+  "diagnostics": {
+    "title": "डायग्नोस्टिक्स",
+    "subtitle": "लैब और रेडियोलॉजी वर्कलिस्ट",
+    "tabs": {
+      "lab": "लैबोरेटरी",
+      "radiology": "रेडियोलॉजी"
+    },
+    "modality": {
+      "X-RAY": "एक्स-रे",
+      "CT": "सीटी",
+      "MRI": "एमआरआई"
+    },
+    "panels": {
+      "cbc": "कम्प्लीट ब्लड काउंट (CBC)",
+      "lipid": "लिपिड पैनल",
+      "glucose": "फास्टिंग ब्लड ग्लूकोज़",
+      "thyroid": "थायरॉइड प्रोफ़ाइल (TSH)",
+      "lft": "लिवर फ़ंक्शन टेस्ट"
+    },
+    "analytes": {
+      "hemoglobin": "हीमोग्लोबिन",
+      "rbc": "RBC काउंट",
+      "wbc": "WBC काउंट",
+      "platelets": "प्लेटलेट काउंट",
+      "hematocrit": "हेमाटोक्रिट",
+      "cholesterol": "कुल कोलेस्ट्रॉल",
+      "triglycerides": "ट्राइग्लिसराइड्स",
+      "hdl": "HDL कोलेस्ट्रॉल",
+      "ldl": "LDL कोलेस्ट्रॉल",
+      "glucoseFasting": "ग्लूकोज़ (फास्टिंग)",
+      "tsh": "TSH",
+      "bilirubinTotal": "कुल बिलीरुबिन",
+      "sgpt": "SGPT (ALT)",
+      "sgot": "SGOT (AST)"
+    },
+    "lab": {
+      "tabs": {
+        "collection": "संग्रह शेष ({{count}})",
+        "entry": "परिणाम प्रविष्टि ({{count}})",
+        "signoff": "पैथोलॉजिस्ट साइन-ऑफ़ ({{count}})"
+      },
+      "status": {
+        "PENDING_COLLECTION": "संग्रह शेष",
+        "PENDING_RESULT": "परिणाम प्रविष्टि",
+        "TO_VERIFY": "सत्यापन हेतु",
+        "COMPLETED": "पूर्ण"
+      },
+      "flag": {
+        "low": "कम",
+        "high": "अधिक",
+        "normal": "सामान्य"
+      },
+      "col": {
+        "patient": "रोगी",
+        "uhid": "UHID",
+        "test": "अनुरोधित जाँच",
+        "ordered": "अनुरोध समय",
+        "status": "स्थिति",
+        "action": "कार्रवाई"
+      },
+      "preview": {
+        "test": "जाँच",
+        "result": "परिणाम",
+        "reference": "संदर्भ सीमा",
+        "flag": "फ़्लैग"
+      },
+      "collection": {
+        "action": "बारकोड प्रिंट करें और संग्रह करें",
+        "emptyTitle": "संग्रह हेतु कोई नमूना नहीं",
+        "emptyBody": "नई अनुरोधित जाँचें यहाँ बारकोड प्रिंट और संग्रह हेतु दिखेंगी।",
+        "toastTitle": "बारकोड बन गया",
+        "toastBody": "{{name}} · {{barcode}} — नमूना संग्रहित।"
+      },
+      "entry": {
+        "submit": "सत्यापन हेतु भेजें",
+        "emptyTitle": "परिणाम प्रविष्टि हेतु कोई नमूना नहीं",
+        "emptyBody": "संग्रहित नमूने यहाँ परिणाम प्रविष्टि हेतु दिखेंगे।",
+        "toastTitle": "सत्यापन हेतु भेजा गया",
+        "toastBody": "परिणाम पैथोलॉजिस्ट को भेजे गए।",
+        "errors": {
+          "required": "मान दर्ज करें।",
+          "invalid": "एक मान्य गैर-ऋणात्मक संख्या दर्ज करें।",
+          "summary_one": "{{count}} फ़ील्ड पर ध्यान दें",
+          "summary_other": "{{count}} फ़ील्ड पर ध्यान दें"
+        }
+      },
+      "signoff": {
+        "worklist": "साइन-ऑफ़ शेष ({{count}})",
+        "emptyTitle": "सत्यापन हेतु कुछ नहीं",
+        "emptyBody": "दर्ज परिणाम जो सत्यापन हेतु शेष हैं, यहाँ दिखेंगे।",
+        "noSelectionTitle": "समीक्षा हेतु परिणाम चुनें",
+        "noSelectionBody": "परिणाम देखने हेतु बाएँ से नमूना चुनें।",
+        "abnormalTag": "असामान्य",
+        "hasAbnormal": "असामान्य परिणाम मौजूद",
+        "approve": "स्वीकृत करें और साइन करें",
+        "recentlySigned_one": "आज साइन किए ({{count}})",
+        "recentlySigned_other": "आज साइन किए ({{count}})",
+        "confirmTitle": "रिपोर्ट स्वीकृत करें और साइन करें",
+        "confirmConsequence": "साइन करने के बाद यह रिपोर्ट रोगी रिकॉर्ड में जारी हो जाती है और संपादित नहीं की जा सकती। साइन करने से पहले रोगी की पुष्टि करें।",
+        "confirmAction": "स्वीकृत करें और साइन करें",
+        "toastTitle": "रिपोर्ट साइन हुई",
+        "toastBody": "रिपोर्ट रोगी रिकॉर्ड में जारी कर दी गई है।"
+      }
+    },
+    "radiology": {
+      "status": {
+        "SCHEDULED": "निर्धारित",
+        "REPORTING": "रिपोर्टिंग",
+        "SIGNED_OFF": "साइन-ऑफ़"
+      },
+      "filterLabel": "मोडैलिटी अनुसार फ़िल्टर",
+      "allModalities": "सभी",
+      "report": "रिपोर्ट",
+      "reportingTitle": "रिपोर्टिंग",
+      "emptyTitle": "कोई जाँच निर्धारित नहीं",
+      "emptyBody": "चयनित मोडैलिटी हेतु निर्धारित जाँचें यहाँ दिखेंगी।",
+      "templateLabel": "मानक टेम्पलेट",
+      "templateHint": "टेम्पलेट चुनने पर रिपोर्ट सामग्री भर जाती है। आवश्यकतानुसार संपादित करें।",
+      "templatePlaceholder": "रिक्त रिपोर्ट से शुरू करें",
+      "findingsLabel": "निष्कर्ष और इम्प्रेशन",
+      "findingsPlaceholder": "तकनीक, निष्कर्ष और इम्प्रेशन का वर्णन करें।",
+      "finalize": "अंतिम रूप दें और साइन करें",
+      "backToEdit": "संपादन पर लौटें",
+      "confirmSign": "रिपोर्ट साइन करें",
+      "confirmConsequence": "साइन करने के बाद यह रिपोर्ट रोगी रिकॉर्ड में जारी हो जाती है और संपादित नहीं की जा सकती। साइन करने से पहले रोगी की पुष्टि करें।",
+      "toastTitle": "जाँच साइन-ऑफ़ हुई",
+      "toastBody": "रिपोर्ट रोगी रिकॉर्ड में जारी कर दी गई है।",
+      "errors": {
+        "textRequired": "साइन करने से पहले रिपोर्ट के निष्कर्ष दर्ज करें।"
+      }
+    },
+    "templates": {
+      "normal_chest_xray": {
+        "label": "सामान्य चेस्ट एक्स-रे",
+        "body": "जाँच: चेस्ट रेडियोग्राफ़, PA व्यू।\n\nनिष्कर्ष:\n- फेफड़े स्वच्छ; कोई कंसॉलिडेशन, इफ़्यूज़न या न्यूमोथोरैक्स नहीं।\n- हृदय छाया आकार और रूपरेखा में सामान्य।\n- मीडियास्टाइनल रूपरेखा सामान्य।\n- अस्थि वक्ष और सॉफ़्ट टिश्यू सामान्य।\n\nइम्प्रेशन:\nकोई तीव्र कार्डियोपल्मोनरी असामान्यता नहीं।"
+      },
+      "normal_knee_mri": {
+        "label": "मानक नी (घुटना) एमआरआई",
+        "body": "जाँच: घुटने की एमआरआई, मल्टीप्लेनर मल्टीसीक्वेंस, बिना कॉन्ट्रास्ट।\n\nनिष्कर्ष:\n- क्रूसिएट और कोलैटरल लिगामेंट अक्षुण्ण।\n- मेनिस्की की आकृति और सिग्नल सामान्य; कोई टियर नहीं।\n- आर्टिकुलर कार्टिलेज सुरक्षित।\n- कोई जॉइंट इफ़्यूज़न नहीं। बोन मैरो सिग्नल सामान्य।\n\nइम्प्रेशन:\nघुटने की सामान्य एमआरआई।"
+      },
+      "normal_ct_head": {
+        "label": "सामान्य सीटी हेड",
+        "body": "जाँच: सिर की सीटी, बिना कॉन्ट्रास्ट।\n\nनिष्कर्ष:\n- कोई इंट्राक्रेनियल रक्तस्राव, मास इफ़ेक्ट या मिडलाइन शिफ़्ट नहीं।\n- ग्रे-व्हाइट विभेदन सुरक्षित।\n- वेंट्रिकल और सल्साई आयु अनुरूप सामान्य।\n- कोई तीव्र इन्फ़ार्क्ट नहीं। खोपड़ी और दृश्य परानासल साइनस स्वच्छ।\n\nइम्प्रेशन:\nकोई तीव्र इंट्राक्रेनियल असामान्यता नहीं।"
+      },
+      "normal_mri_brain": {
+        "label": "मानक ब्रेन एमआरआई",
+        "body": "जाँच: मस्तिष्क की एमआरआई, मल्टीप्लेनर मल्टीसीक्वेंस, बिना कॉन्ट्रास्ट।\n\nनिष्कर्ष:\n- डिफ़्यूज़न-वेटेड इमेजिंग पर कोई तीव्र इन्फ़ार्क्ट नहीं।\n- कोई इंट्राक्रेनियल रक्तस्राव या मास लीज़न नहीं।\n- वेंट्रिकुलर सिस्टम सामान्य। कोई असामान्य एक्स्ट्रा-एक्सियल कलेक्शन नहीं।\n- दृश्य परानासल साइनस और मास्टॉइड स्वच्छ।\n\nइम्प्रेशन:\nमस्तिष्क की सामान्य एमआरआई।"
+      }
+    },
+    "viewer": {
+      "drawerTitle": "डायग्नोस्टिक रिपोर्ट",
+      "labTitle": "लैबोरेटरी रिपोर्ट",
+      "radiologyTitle": "रेडियोलॉजी रिपोर्ट",
+      "reportId": "रिपोर्ट आईडी: {{id}}",
+      "patient": "रोगी",
+      "signedBy": "रिपोर्ट द्वारा",
+      "reportedOn": "रिपोर्ट तिथि",
+      "referenceNote": "संदर्भ सीमाएँ विधि- और जनसंख्या-निर्भर हैं। नैदानिक संदर्भ में व्याख्या करें।",
+      "electronicallySigned": "{{datetime}} को इलेक्ट्रॉनिक रूप से साइन किया गया। भौतिक हस्ताक्षर आवश्यक नहीं।",
+      "print": "प्रिंट",
+      "viewReport": "रिपोर्ट देखें",
+      "notFoundTitle": "रिपोर्ट उपलब्ध नहीं",
+      "notFoundBody": "id {{id}} हेतु कोई रिपोर्ट नहीं मिली।"
+    }
+  },
+  "pharmacy": {
+    "title": "फार्मेसी और सप्लाई चेन",
+    "subtitle": "वितरण, स्टोर इन्वेंट्री और खरीद",
+    "tabs": {
+      "counter": "फार्मेसी काउंटर",
+      "inventory": "स्टोर इन्वेंट्री",
+      "procurement": "खरीद",
+      "patients": "मरीज़",
+      "reports": "रिपोर्ट"
+    },
+    "field": {
+      "batch": "बैच",
+      "hsn": "HSN",
+      "gstPct": "जीएसटी {{pct}}%"
+    },
+    "batchExpiry": {
+      "expired": "एक्सपायर {{date}}",
+      "expires": "एक्सपायरी {{date}}",
+      "daysLeft": "{{days}} दिन शेष"
+    },
+    "rxStatus": {
+      "pending": "लंबित",
+      "partial": "आंशिक",
+      "fulfilled": "पूर्ण"
+    },
+    "poStatus": {
+      "draft": "ड्राफ्ट",
+      "pendingApproval": "अनुमोदन लंबित",
+      "approved": "अनुमोदित",
+      "received": "प्राप्त"
+    },
+    "stock": {
+      "expired": "एक्सपायर",
+      "expiring": "जल्द एक्सपायर",
+      "low": "कम स्टॉक",
+      "healthy": "स्टॉक में"
+    },
+    "payment": {
+      "label": "भुगतान",
+      "cash": "नकद",
+      "upi": "UPI",
+      "card": "कार्ड",
+      "credit": "उधार"
+    },
+    "totals": {
+      "subtotal": "उप-योग",
+      "discount": "छूट ({{pct}}%)",
+      "taxable": "कर-योग्य मूल्य",
+      "cgst": "CGST",
+      "sgst": "SGST",
+      "slabDetail": "जीएसटी {{pct}}%: {{amount}}",
+      "gst": "जीएसटी (12%)",
+      "total": "कुल"
+    },
+    "counter": {
+      "tabs": {
+        "emr": "EMR नुस्खे",
+        "walkin": "काउंटर बिक्री (वॉक-इन)",
+        "returns": "वापसी"
+      },
+      "searchPlaceholder": "ब्रांड, जेनेरिक, निर्माता या बैच से खोजें",
+      "noMatches": "\"{{query}}\" से कोई दवा मेल नहीं खाती",
+      "inStock": "{{qty}} {{unit}} स्टॉक में",
+      "outOfStock": "स्टॉक में नहीं",
+      "expiredBlocked": "एक्सपायर — बेचा नहीं जा सकता",
+      "emptyCart": "बिल में कोई आइटम नहीं",
+      "emptyCartHint": "ऊपर खोजें — ↓ फिर Enter से शीर्ष परिणाम जुड़ता है",
+      "saleComplete": "बिक्री {{no}} बिल हुई — {{amount}}",
+      "saleDoneTitle": "बिक्री बिल हुई",
+      "newSale": "नई बिक्री",
+      "billAndPrint": "बिल और प्रिंट · {{amount}}"
+    },
+    "customer": {
+      "title": "ग्राहक",
+      "name": "ग्राहक का नाम",
+      "mobile": "मोबाइल नंबर",
+      "hint": "वापसी खोज, रीफिल रिमाइंडर और उधार सक्षम करता है।",
+      "errName": "उधार बिक्री हेतु ग्राहक का नाम आवश्यक है।",
+      "errMobile": "मोबाइल नंबर 10 अंकों का होना चाहिए।",
+      "walkIn": "वॉक-इन"
+    },
+    "billing": {
+      "title": "बिल",
+      "discount": "छूट",
+      "discountAria": "बिल छूट प्रतिशत"
+    },
+    "gst": {
+      "lineInfo": "HSN {{hsn}} · जीएसटी {{pct}}%"
+    },
+    "queue": {
+      "title": "नुस्खा कतार",
+      "count": "{{count}} प्रतीक्षारत",
+      "empty": "कोई नुस्खा प्रतीक्षारत नहीं",
+      "itemCount": "{{count}} आइटम"
+    },
+    "cart": {
+      "drug": "दवा",
+      "prescribed": "निर्धारित",
+      "stock": "स्टॉक",
+      "dispense": "वितरण",
+      "qty": "मात्रा",
+      "unitPrice": "दर",
+      "lineTotal": "राशि",
+      "remove": "हटाएं",
+      "substitute": "विकल्प",
+      "selectPrompt": "वितरण शुरू करने हेतु कतार से एक नुस्खा चुनें",
+      "substitutedFrom": "{{name}} के स्थान पर",
+      "alreadyDispensed": "{{qty}} {{unit}} पहले ही वितरित",
+      "shortStock": "केवल {{qty}} {{unit}} स्टॉक में",
+      "dispenseAria": "{{name}} हेतु वितरित मात्रा",
+      "substituteAria": "{{name}} का विकल्प चुनें",
+      "qtyAria": "{{name}} हेतु मात्रा",
+      "removeAria": "{{name}} हटाएं",
+      "dispenseAndBill": "वितरण और बिल · {{amount}}"
+    },
+    "confirm": {
+      "title": "वितरण की पुष्टि करें",
+      "subtitle": "वितरण से पहले रोगी की पुष्टि करें।",
+      "confirm": "वितरण और बिल",
+      "substituted": "विकल्पित"
+    },
+    "dispensed": {
+      "title": "वितरित",
+      "invoice": "इनवॉइस {{no}}",
+      "patient": "रोगी",
+      "items": "आइटम",
+      "next": "अगला रोगी वितरित करें"
+    },
+    "substitute": {
+      "title": "दवा का विकल्प",
+      "subtitle": "स्टॉक से वैकल्पिक ब्रांड या जेनेरिक चुनें।",
+      "prescribed": "निर्धारित",
+      "findReplacement": "विकल्प खोजें",
+      "searchPlaceholder": "ब्रांड, जेनेरिक, निर्माता या बैच से स्टॉक खोजें",
+      "sameGeneric": "स्टॉक में वही जेनेरिक"
+    },
+    "returns": {
+      "searchLabel": "बिल खोजें",
+      "searchPlaceholder": "इनवॉइस नं, ग्राहक नाम, MRN या मोबाइल",
+      "find": "खोजें",
+      "recent": "हाल के:",
+      "notFound": "\"{{query}}\" से कोई बिल मेल नहीं खाता",
+      "results": "{{count}} बिल मेल खाते हैं — एक चुनें",
+      "done": "{{count}} यूनिट स्टॉक में वापस — रिफंड {{amount}}",
+      "return": "वापसी",
+      "dispensed": "वितरित",
+      "alreadyReturned": "वापस",
+      "returnQty": "वापसी मात्रा",
+      "refund": "रिफंड",
+      "selectAria": "वापसी हेतु {{name}} चुनें",
+      "qtyAria": "{{name}} हेतु वापसी मात्रा",
+      "fullyReturned": "पूर्णतः वापस",
+      "process": "वापसी प्रोसेस करें",
+      "processRefund": "रिफंड प्रोसेस करें · {{amount}}"
+    },
+    "inv": {
+      "search": "खोजें",
+      "searchPlaceholder": "ब्रांड, जेनेरिक, निर्माता या बैच से खोजें",
+      "storeFilter": "स्टोर",
+      "allStores": "सभी स्टोर",
+      "filter": "स्थिति से फ़िल्टर",
+      "filterAll": "सभी स्टॉक",
+      "filterFast": "तेज़ बिक्री",
+      "newTransfer": "नया ट्रांसफर",
+      "reorder": "री-ऑर्डर",
+      "reorderAria": "{{name}} री-ऑर्डर करें",
+      "reorderLow": "कम स्टॉक री-ऑर्डर करें ({{count}})",
+      "showing": "{{total}} में से {{count}} बैच दिखाए जा रहे",
+      "sortNote": "तात्कालिकता के क्रम में — एक्सपायर और निकट-एक्सपायरी पहले",
+      "empty": "वर्तमान फ़िल्टर से कोई आइटम मेल नहीं खाता",
+      "min": "न्यूनतम {{qty}}",
+      "productTotal": "कुल {{qty}} · न्यूनतम {{min}}",
+      "expiresIn": "{{days}} दिन में",
+      "expiredAgo": "{{days}} दिन पहले एक्सपायर",
+      "fastMover": "तेज़ बिक्री",
+      "slowMover": "धीमी बिक्री",
+      "alert": {
+        "low": "कम स्टॉक वाले उत्पाद",
+        "expiring": "30 दिनों में एक्सपायर",
+        "expired": "एक्सपायर बैच",
+        "slow": "धीमी बिक्री वाले उत्पाद"
+      },
+      "kpi": {
+        "products": "उत्पाद",
+        "batches": "बैच",
+        "actNow": "तुरंत कार्रवाई",
+        "writeOff": "राइट-ऑफ",
+        "review": "समीक्षा करें",
+        "lowAria": "{{count}} उत्पाद कम स्टॉक में — सूची फ़िल्टर करें",
+        "expiringAria": "{{count}} बैच 30 दिनों में एक्सपायर — सूची फ़िल्टर करें",
+        "expiredAria": "{{count}} एक्सपायर बैच — सूची फ़िल्टर करें",
+        "slowAria": "{{count}} धीमी बिक्री वाले उत्पाद — सूची फ़िल्टर करें"
+      },
+      "col": {
+        "item": "आइटम",
+        "generic": "जेनेरिक नाम",
+        "brand": "ब्रांड नाम",
+        "batch": "बैच नं",
+        "expiry": "एक्सपायरी",
+        "stock": "वर्तमान स्टॉक",
+        "sold30": "बिके (30 दिन)",
+        "unitPrice": "दर",
+        "status": "स्थिति",
+        "actions": "कार्रवाई"
+      }
+    },
+    "transfer": {
+      "title": "स्टॉक ट्रांसफर और समायोजन",
+      "subtitle": "स्टॉक को सब-स्टोर में भेजें या मैनुअल समायोजन दर्ज करें।",
+      "modeTransfer": "ट्रांसफर",
+      "modeAdjust": "समायोजन",
+      "item": "आइटम",
+      "selectItem": "एक आइटम चुनें",
+      "available": "{{store}} में {{qty}} {{unit}} उपलब्ध",
+      "toStore": "इसमें ट्रांसफर",
+      "selectStore": "एक स्टोर चुनें",
+      "direction": "समायोजन",
+      "increase": "बढ़ाएं",
+      "decrease": "घटाएं",
+      "qty": "मात्रा",
+      "reasonLabel": "कारण",
+      "selectReason": "एक कारण चुनें",
+      "note": "टिप्पणी",
+      "notePlaceholder": "ऑडिट हेतु वैकल्पिक विवरण",
+      "submitTransfer": "स्टॉक ट्रांसफर करें",
+      "submitAdjust": "समायोजन दर्ज करें",
+      "defaultTransferReason": "{{store}} में ट्रांसफर",
+      "doneTransfer": "{{name}} की {{qty}} {{unit}} {{store}} में ट्रांसफर की गई",
+      "doneAdjust": "{{name}} को {{sign}}{{qty}} {{unit}} समायोजित किया गया",
+      "errItem": "एक आइटम चुनें।",
+      "errQty": "कम से कम 1 मात्रा दर्ज करें।",
+      "errStore": "एक गंतव्य स्टोर चुनें।",
+      "errSameStore": "स्रोत से भिन्न स्टोर चुनें।",
+      "errExceeds": "केवल {{qty}} उपलब्ध।",
+      "errReason": "एक कारण चुनें।",
+      "reason": {
+        "breakage": "टूट-फूट",
+        "expiry": "एक्सपायरी राइट-ऑफ",
+        "countMismatch": "स्टॉक गणना बेमेल",
+        "loss": "चोरी / हानि",
+        "other": "अन्य"
+      }
+    },
+    "po": {
+      "intro": "परचेज़ ऑर्डर ड्राफ्ट से अनुमोदन, फिर गुड्स रिसीप्ट तक जाते हैं।",
+      "tabs": {
+        "orders": "परचेज़ ऑर्डर",
+        "vendors": "वेंडर"
+      },
+      "detailTitle": "परचेज़ ऑर्डर {{no}}",
+      "openAria": "परचेज़ ऑर्डर {{no}} खोलें",
+      "receivedDetail": "गुड्स प्राप्त होकर स्टॉक में पोस्ट हो गए। नए बैच स्टोर इन्वेंट्री में हैं।",
+      "stockContext": "स्टॉक में {{qty}} {{unit}} · न्यूनतम {{min}}",
+      "create": "PO बनाएं",
+      "createTitle": "परचेज़ ऑर्डर बनाएं",
+      "createSubtitle": "एक वेंडर चुनें और ऑर्डर हेतु आइटम जोड़ें।",
+      "vendor": "वेंडर",
+      "selectVendor": "एक वेंडर चुनें",
+      "date": "ऑर्डर तिथि",
+      "addItems": "आइटम जोड़ें",
+      "lineItem": "आइटम",
+      "rate": "दर",
+      "orderQty": "ऑर्डर मात्रा",
+      "orderQtyAria": "{{name}} हेतु ऑर्डर मात्रा",
+      "lineTotal": "लाइन कुल",
+      "perUnit": "प्रति {{unit}}",
+      "noLines": "अभी तक कोई आइटम नहीं जोड़ा",
+      "total": "PO कुल",
+      "saveDraft": "ड्राफ्ट सहेजें",
+      "submitForApproval": "अनुमोदन हेतु भेजें",
+      "createdDraft": "ड्राफ्ट {{no}} सहेजा गया",
+      "createdSubmitted": "{{no}} अनुमोदन हेतु भेजा गया",
+      "submit": "अनुमोदन हेतु भेजें",
+      "approve": "अनुमोदित करें",
+      "receive": "गुड्स प्राप्त करें (GRN)",
+      "receivedNote": "प्राप्त",
+      "submittedNote": "परचेज़ ऑर्डर अनुमोदन हेतु भेजा गया",
+      "approvedNote": "परचेज़ ऑर्डर अनुमोदित — प्राप्ति हेतु तैयार",
+      "empty": "अभी तक कोई परचेज़ ऑर्डर नहीं",
+      "errVendor": "एक वेंडर चुनें।",
+      "errDate": "मान्य तिथि दर्ज करें (DD/MM/YYYY)।",
+      "errNoLines": "कम से कम एक आइटम जोड़ें।",
+      "errQty": "ऑर्डर मात्रा कम से कम 1 होनी चाहिए।",
+      "col": {
+        "number": "PO नंबर",
+        "vendor": "वेंडर",
+        "date": "तिथि",
+        "items": "आइटम",
+        "total": "कुल",
+        "status": "स्थिति",
+        "actions": "कार्रवाई"
+      }
+    },
+    "grn": {
+      "title": "गुड्स प्राप्त करें · {{no}}",
+      "subtitle": "{{vendor}} से डिलीवरी को ऑर्डर के विरुद्ध मिलाएं।",
+      "instructions": "प्रत्येक लाइन हेतु वास्तव में प्राप्त मात्रा, सप्लायर बैच नंबर और एक्सपायरी दर्ज करें। ये ट्रेसबिलिटी हेतु अनिवार्य हैं।",
+      "item": "आइटम",
+      "ordered": "ऑर्डर किया",
+      "received": "प्राप्त",
+      "batch": "सप्लायर बैच",
+      "expiry": "एक्सपायरी",
+      "batchPlaceholder": "बैच नं",
+      "receivedAria": "{{name}} हेतु प्राप्त मात्रा",
+      "batchAria": "{{name}} हेतु सप्लायर बैच नंबर",
+      "expiryAria": "{{name}} हेतु एक्सपायरी तिथि",
+      "shortShip": "{{qty}} {{unit}} कम",
+      "overShip": "{{qty}} {{unit}} अधिक",
+      "post": "इन्वेंट्री में पोस्ट करें",
+      "posted": "{{no}} हेतु GRN पोस्ट हुआ — {{lines}} बैच, {{units}} यूनिट स्टॉक में जोड़े गए",
+      "dateHint": "आज {{today}} है। एक्सपायरी DD/MM/YYYY में दर्ज करें।",
+      "errQty": "मान्य मात्रा दर्ज करें।",
+      "errBatch": "बैच नंबर आवश्यक है।",
+      "errExpiry": "मान्य एक्सपायरी दर्ज करें (DD/MM/YYYY)।",
+      "errNothing": "कम से कम एक लाइन हेतु प्राप्त मात्रा दर्ज करें।"
+    },
+    "vendors": {
+      "col": {
+        "vendor": "वेंडर",
+        "contact": "संपर्क",
+        "reliability": "विश्वसनीयता",
+        "openPos": "खुले PO"
+      },
+      "reliability": "{{score}}/5",
+      "createPoAria": "{{name}} हेतु परचेज़ ऑर्डर बनाएं",
+      "empty": "कोई वेंडर दर्ज नहीं"
+    },
+    "patients": {
+      "search": "मरीज़ खोजें",
+      "searchPlaceholder": "नाम, मोबाइल या MRN",
+      "listAria": "मरीज़ सूची",
+      "detailAria": "मरीज़ का रिकॉर्ड",
+      "noMatches": "\"{{query}}\" से कोई मरीज़ मेल नहीं खाता",
+      "emptyList": "अभी कोई मरीज़ नहीं। बिलिंग पर नाम या मोबाइल दर्ज करने से यह सूची बनती है।",
+      "emptyTitle": "कोई मरीज़ चयनित नहीं",
+      "emptyHint": "रिकॉर्ड देखने हेतु खोजें और एक मरीज़ चुनें",
+      "mrn": "MRN {{mrn}}",
+      "noMobile": "मोबाइल दर्ज नहीं",
+      "noMobileHint": "रिमाइंडर सक्षम करने हेतु अगली बिलिंग पर मोबाइल नंबर दर्ज करें।",
+      "visits": "{{count}} विज़िट",
+      "spend": "{{amount}} कुल खर्च",
+      "lastVisit": "अंतिम विज़िट {{date}}",
+      "whatsapp": "WhatsApp",
+      "sms": "SMS",
+      "refillTitle": "रीफिल निगरानी",
+      "noRefills": "कोई रीफिल देय नहीं।",
+      "lastBought": "{{qty}} {{unit}} खरीदे {{date}} — {{days}} दिन पहले",
+      "remind": "याद दिलाएं",
+      "remindAria": "{{item}} हेतु रीफिल रिमाइंडर भेजें",
+      "refillMsg": "नमस्ते {{name}}, आपकी फार्मेसी की ओर से: आपकी {{item}} समाप्त हो रही होगी। रीफिल हेतु उत्तर दें या हमारे पास आएं।",
+      "genericMsg": "नमस्ते {{name}}, यह आपकी फार्मेसी की ओर से संदेश है।",
+      "historyTitle": "इतिहास",
+      "rxFrom": "नुस्खा — {{doctor}}",
+      "hasReturns": "वापस किए गए आइटम शामिल"
+    },
+    "reports": {
+      "rangeLabel": "अवधि",
+      "range": {
+        "today": "आज",
+        "7d": "पिछले 7 दिन",
+        "30d": "पिछले 30 दिन"
+      },
+      "kpi": {
+        "sales": "बिक्री",
+        "bills": "{{count}} बिल",
+        "gst": "जीएसटी संग्रह",
+        "returns": "वापसी मूल्य",
+        "expiryRisk": "एक्सपायरी जोखिम में स्टॉक (≤90 दिन)",
+        "review": "समीक्षा करें"
+      },
+      "gstTitle": "जीएसटी सारांश",
+      "gst": {
+        "slab": "स्लैब",
+        "rate": "जीएसटी {{pct}}%",
+        "taxable": "कर-योग्य मूल्य",
+        "cgst": "CGST",
+        "sgst": "SGST",
+        "total": "कुल जीएसटी",
+        "totalRow": "कुल",
+        "empty": "इस अवधि में कोई बिक्री नहीं"
+      },
+      "moversTitle": "उत्पाद बिक्री गति",
+      "topMovers": "सबसे तेज़ बिकने वाले",
+      "slowMovers": "धीमे (अवधि में कोई बिक्री नहीं)",
+      "noSales": "इस अवधि में कोई बिक्री नहीं।",
+      "noSlow": "स्टॉक की हर वस्तु इस अवधि में बिकी।",
+      "soldQty": "{{qty}} {{unit}}",
+      "onShelf": "{{qty}} {{unit}} शेल्फ पर",
+      "valueStuck": "{{amount}} अटका हुआ",
+      "registerTitle": "बिक्री रजिस्टर",
+      "register": {
+        "invoice": "इनवॉइस",
+        "when": "तिथि व समय",
+        "customer": "ग्राहक",
+        "payment": "भुगतान",
+        "gst": "जीएसटी",
+        "total": "कुल",
+        "walkIn": "वॉक-इन",
+        "empty": "इस अवधि में कोई बिल नहीं"
+      },
+      "movementsTitle": "स्टॉक मूवमेंट",
+      "noMovements": "अभी तक कोई ट्रांसफर या समायोजन दर्ज नहीं।",
+      "movementRoute": "{{from}} → {{to}}",
+      "movementQty": "{{qty}} यूनिट"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+/* src/lib/tokens.css — the single source of truth for colour, size, motion.
+   Components must consume these variables; never inline hex/px/shadow.
+   See CLAUDE.md §3 (tokens) and §4 (density). */
+
+:root {
+  /* ---- Surfaces & text (light theme = default for OPD/EMR) ---- */
+  --color-bg:            #F7F8FA;
+  --color-surface:       #FFFFFF;
+  --color-surface-2:     #F1F3F6;
+  --color-border:        #E2E6EC;
+  --color-border-strong: #CBD2DC;
+  --color-text:          #15202B;
+  --color-text-secondary:#4A5666;
+  --color-text-muted:    #79859A;
+
+  /* ---- Brand / primary action (calm clinical blue) ---- */
+  --color-primary:        #0B6BCB;
+  --color-primary-hover:  #095BAC;
+  --color-primary-active: #074D92;
+  --color-primary-subtle: #E7F1FB;
+  --color-on-primary:     #FFFFFF;
+
+  /* ---- Semantic (UI feedback) ---- */
+  --color-success:#1E7D45;  --color-success-subtle:#E4F3EA;
+  --color-warning:#B25E00;  --color-warning-subtle:#FBEFDD;
+  --color-danger: #C0271C;  --color-danger-subtle: #FBE6E4;
+  --color-info:   #0B6BCB;  --color-info-subtle:   #E7F1FB;
+
+  /* ---- Clinical status (always paired with icon + text label) ---- */
+  --color-critical:#C0271C;
+  --color-caution: #B25E00;
+  --color-stable:  #1E7D45;
+  --color-neutral: #4A5666;
+  --color-pending: #0B6BCB;
+
+  /* ---- Focus ---- */
+  --color-focus: var(--color-primary);
+  --focus-ring: 0 0 0 2px var(--color-surface), 0 0 0 4px var(--color-focus);
+
+  /* ---- Radii ---- */
+  --radius-sm:4px; --radius-md:6px; --radius-lg:8px; --radius-full:9999px;
+
+  /* ---- Elevation ---- */
+  --shadow-sm:0 1px 2px rgba(20,32,43,.06);
+  --shadow-md:0 2px 8px rgba(20,32,43,.10);
+  --shadow-lg:0 8px 24px rgba(20,32,43,.16);
+
+  /* ---- Z-index scale ---- */
+  --z-sticky:100; --z-dropdown:1000; --z-overlay:1100; --z-modal:1200; --z-toast:1300; --z-tooltip:1400;
+
+  /* ---- Motion ---- */
+  --motion-fast:120ms; --motion:180ms; --motion-slow:240ms;
+  --ease-out:cubic-bezier(.2,.8,.2,1);
+
+  /* ---- Type ---- */
+  --font-ui: "Inter", "Noto Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-num: "Inter", system-ui, sans-serif;
+  --fw-regular:400; --fw-medium:500; --fw-semibold:600;
+  --lh-tight:1.3; --lh-normal:1.5;
+}
+
+/* ---- Density: comfortable (default) ---- */
+:root, [data-density="comfortable"] {
+  --control-h:40px; --row-h:44px; --tap-min:40px; --icon:18px;
+  --font-size-body:14px; --font-size-sm:13px; --font-size-xs:12px;
+  --space-field:16px; --space-section:24px; --table-cell-x:12px; --table-cell-y:10px;
+}
+[data-density="compact"] {
+  --control-h:32px; --row-h:36px; --tap-min:32px; --icon:16px;
+  --font-size-body:13px; --font-size-sm:12px; --font-size-xs:11px;
+  --space-field:12px; --space-section:16px; --table-cell-x:10px; --table-cell-y:6px;
+}
+[data-density="spacious"] {
+  --control-h:52px; --row-h:60px; --tap-min:48px; --icon:22px;
+  --font-size-body:16px; --font-size-sm:14px; --font-size-xs:13px;
+  --space-field:20px; --space-section:32px; --table-cell-x:16px; --table-cell-y:14px;
+}
+
+/* ---- Dark / high-contrast theme (default for ICU dim-room monitors) ---- */
+.theme-dark {
+  --color-bg:#0E141B; --color-surface:#161E27; --color-surface-2:#1E2832;
+  --color-border:#2A3744; --color-border-strong:#3A4A59;
+  --color-text:#F2F5F8; --color-text-secondary:#B6C2CF; --color-text-muted:#7E8D9C;
+  --color-primary:#4AA3FF; --color-primary-hover:#6BB5FF; --color-primary-subtle:#13283F;
+  --color-success:#3FC571; --color-warning:#F0A23E; --color-danger:#FF6B5E; --color-info:#4AA3FF;
+  --color-critical:#FF6B5E; --color-caution:#F0A23E; --color-stable:#3FC571;
+  --color-neutral:#B6C2CF; --color-pending:#4AA3FF;
+  --shadow-sm:none; --shadow-md:0 2px 8px rgba(0,0,0,.4); --shadow-lg:0 8px 24px rgba(0,0,0,.5);
+}
